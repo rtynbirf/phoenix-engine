@@ -20,7 +20,7 @@ def main():
     rd = [{"name": x["name"], "description": x.get("description"), "topics": x.get("topics"),
            "created_at": x.get("created_at"), "pushed_at": x.get("pushed_at"),
            "default_branch": x.get("default_branch"), "archived": bool(x.get("archived"))} for x in repos]
-    readmes = {r["name"]: C.get_readme(r["name"], r["branch"], TOK) for r in rd}
+    readmes = {r["name"]: C.get_readme(r["name"], r.get("default_branch") or "main", TOK) for r in rd}
     schools = json.load(open(os.path.join(HERE, "schools.json")))
     waves = {r["name"]: wave_of(r["name"], r["created_at"]) for r in rd}
     snap = C.build_snapshot(rd, readmes, schools, waves)
