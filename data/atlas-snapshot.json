@@ -1,12 +1,12 @@
 {
  "schema": "atlas-snapshot/v1",
  "owner": "rtynbirf",
- "generated_utc": "2026-12-02T16:05:32Z",
+ "generated_utc": "2026-12-02T16:21:08Z",
  "source": "GitHub REST API v3 · данные собраны в доверенном процессе, без секретов в браузере",
  "edge_rule": "связь = упоминание имени тела в README другого тела; каждая связь несёт цитату-доказательство",
  "counts": {
-  "repos": 90,
-  "edges": 414,
+  "repos": 91,
+  "edges": 415,
   "archived": 1
  },
  "schools": [
@@ -81,7 +81,7 @@
  ],
  "created_range": [
   "2026-09-30",
-  "2026-12-01"
+  "2026-12-02"
  ],
  "repos": [
   {
@@ -336,7 +336,7 @@
    "branch": "main",
    "archived": false,
    "school": "ДОКТРИНА · DOCTRINE",
-   "wave": "r28-ПОПОЛНЕНИЕ (смысловая сцена + полное платье)",
+   "wave": "r28+ ПОПОЛНЕНИЕ (смысловые сцены + полное платье)",
    "stats": {
     "files": 99,
     "dirs": 12,
@@ -694,7 +694,7 @@
    "branch": "main",
    "archived": false,
    "school": "КУЗНЯ · FORGE",
-   "wave": "r28-ПОПОЛНЕНИЕ (смысловая сцена + полное платье)",
+   "wave": "r28+ ПОПОЛНЕНИЕ (смысловые сцены + полное платье)",
    "stats": {
     "files": 33,
     "dirs": 6,
@@ -890,7 +890,7 @@
    "stats": {
     "files": 78,
     "dirs": 17,
-    "commits": 454,
+    "commits": 457,
     "updated": "2026-12-02",
     "releases": 2
    },
@@ -1125,7 +1125,7 @@
    "branch": "main",
    "archived": false,
    "school": "ДОКТРИНА · DOCTRINE",
-   "wave": "r28-ПОПОЛНЕНИЕ (смысловая сцена + полное платье)",
+   "wave": "r28+ ПОПОЛНЕНИЕ (смысловые сцены + полное платье)",
    "stats": {
     "files": 18,
     "dirs": 3,
@@ -1325,7 +1325,7 @@
    "branch": "main",
    "archived": false,
    "school": "МУЗЕЙ · MUSEUM",
-   "wave": "r28-ПОПОЛНЕНИЕ (смысловая сцена + полное платье)",
+   "wave": "r28+ ПОПОЛНЕНИЕ (смысловые сцены + полное платье)",
    "stats": {
     "files": 15,
     "dirs": 3,
@@ -1471,6 +1471,34 @@
    },
    "url": "https://github.com/rtynbirf/os-forge",
    "preview": "https://cdn.jsdelivr.net/gh/rtynbirf/os-forge@main/.github/social-preview.png"
+  },
+  {
+   "name": "phoenix-engine",
+   "desc": "PHOENIX ENGINE · живой атлас Полимат-Универсума: обнаружение, связи, время, свидетельства. GitHub Pages + Atlas Action (снапшоты с provenance, append-only история). REVE=РЕВО",
+   "topics": [
+    "atlas",
+    "github-pages",
+    "interactive",
+    "knowledge-graph",
+    "polimat",
+    "provenance",
+    "vanilla-js"
+   ],
+   "created": "2026-12-02",
+   "pushed": "2026-12-02",
+   "branch": "main",
+   "archived": false,
+   "school": "КУЗНЯ ПОЛИМАТ",
+   "wave": "r28+ ПОПОЛНЕНИЕ (смысловые сцены + полное платье)",
+   "stats": {
+    "files": 11,
+    "dirs": 4,
+    "commits": 7,
+    "updated": "2026-12-02",
+    "releases": 0
+   },
+   "url": "https://github.com/rtynbirf/phoenix-engine",
+   "preview": "https://cdn.jsdelivr.net/gh/rtynbirf/phoenix-engine@main/.github/social-preview.png"
   },
   {
    "name": "polimat-hub",
@@ -2274,7 +2302,7 @@
    "branch": "main",
    "archived": false,
    "school": "КУЗНЯ · FORGE",
-   "wave": "r28-ПОПОЛНЕНИЕ (смысловая сцена + полное платье)",
+   "wave": "r28+ ПОПОЛНЕНИЕ (смысловые сцены + полное платье)",
    "stats": {
     "files": 38,
     "dirs": 9,
@@ -5481,6 +5509,16 @@
    "weight": 1,
    "evidence": {
     "quote": "Дом батника: https://github.com/rtynbirf/os-forge (вынесен из приватной штаб-квартиры ruvson-lyrics по аудиту 4.1/4.14 — смешение доменов «тексты песен» и «сборка ОС» устранено). ## Su",
+    "occurrences": 1
+   }
+  },
+  {
+   "a": "phoenix-engine",
+   "b": "revo",
+   "kind": "mention",
+   "weight": 1,
+   "evidence": {
+    "quote": "/div> <!--ФОРЖ:МУЗА:КОНЕЦ--> <!--ФОРЖ:ПАСПОРТ:НАЧАЛО--> <div align=\"center\"> <img src=\"revo-page.svg\" width=\"100%\" alt=\"РЕВО-паспорт страницы phoenix-engine в каноне ORNAMENTAL MYTH",
     "occurrences": 1
    }
   },
