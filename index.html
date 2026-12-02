@@ -506,13 +506,17 @@ document.getElementById("btn-live").addEventListener("click", async ev => {
   const btn = ev.currentTarget;
   btn.disabled = true;
   try{
-    let repos = [], page = 1, rate = "?";
+    let repos = [], page = 1, rate = "?", blocked = false;
     for (; page <= 2; page++){
       const r = await fetch(`${API}/users/${OWNER}/repos?per_page=100&type=public&page=${page}`, {headers:{Accept:"application/vnd.github+json"}});
       rate = r.headers.get("x-ratelimit-remaining") || rate;
       const b = await r.json();
-      if (!Array.isArray(b) || !b.length) break;
+      if (!Array.isArray(b)){ blocked = true; break; }
       repos = repos.concat(b);
+      if (b.length < 100) break;
+    }
+    if (blocked || !repos.length){
+      throw new Error(rate === "0" ? "лимит безтокенового API исчерпан с этого IP — сверка позже" : "API недоступен из браузера");
     }
     const nowNames = new Set(repos.map(x => x.name));
     const snapNames = new Set(SNAP.repos.map(r => r.name));
