@@ -1,12 +1,12 @@
 {
  "schema": "atlas-snapshot/v1",
  "owner": "rtynbirf",
- "generated_utc": "2026-12-02T16:25:36Z",
+ "generated_utc": "2026-12-02T19:22:12Z",
  "source": "GitHub REST API v3 · данные собраны в доверенном процессе, без секретов в браузере",
  "edge_rule": "связь = упоминание имени тела в README другого тела; каждая связь несёт цитату-доказательство",
  "counts": {
   "repos": 91,
-  "edges": 415,
+  "edges": 437,
   "archived": 1
  },
  "schools": [
@@ -103,7 +103,7 @@
    "stats": {
     "files": 138,
     "dirs": 22,
-    "commits": 666,
+    "commits": 671,
     "updated": "2026-12-02",
     "releases": 1
    },
@@ -367,7 +367,7 @@
    "stats": {
     "files": 45,
     "dirs": 8,
-    "commits": 136,
+    "commits": 138,
     "updated": "2026-12-02",
     "releases": 1
    },
@@ -891,7 +891,7 @@
    "stats": {
     "files": 78,
     "dirs": 17,
-    "commits": 457,
+    "commits": 467,
     "updated": "2026-12-02",
     "releases": 2
    },
@@ -2029,9 +2029,9 @@
    "school": "ФРИДРИХ · ПУТНИК",
    "wave": "r21b-СМЫСЛ + r22-ОДЕВКА (превью + платье)",
    "stats": {
-    "files": 184,
+    "files": 194,
     "dirs": 17,
-    "commits": 871,
+    "commits": 898,
     "updated": "2026-12-02",
     "releases": 1
    },
@@ -2570,16 +2570,6 @@
    "weight": 15,
    "evidence": {
     "quote": "://cdn.jsdelivr.net/gh/rtynbirf/meta-layer-kit@main/repo-muse.svg\" width=\"100%\" alt=\"Муза meta-layer-kit: мастерская КУЗНЯ ПОЛИМАТ, кузня ПОЛИМАТ, раунд 12 · REVE=РЕВО\" /> <br/> <i",
-    "occurrences": 15
-   }
-  },
-  {
-   "a": "rtynbirf",
-   "b": "code",
-   "kind": "mention",
-   "weight": 15,
-   "evidence": {
-    "quote": "т\"></a> <p><sub>соты: <a href=\"https://github.com/rtynbirf/factum/blob/main/JOURNAL.md\"><code>JOURNAL.md</code></a> · ЭКГ: <a href=\"https://github.com/rtynbirf/factum/blob/main/PULSE_",
     "occurrences": 15
    }
   },
@@ -3859,27 +3849,17 @@
    "kind": "mention",
    "weight": 3,
    "evidence": {
-    "quote": "tps://rtynbirf.github.io/singulyar/) | | Изучить взаимодействие автономных компонентов | [cell-swarm](https://github.com/rtynbirf/cell-swarm) · [runtime-protocol](https://github.com/rtynbirf",
+    "quote": "birf/singulyar) · [витрина](https://rtynbirf.github.io/singulyar/) | | **Изучить рой** | [cell-swarm](https://github.com/rtynbirf/cell-swarm) · [runtime-protocol](https://github.com/rtynbirf",
     "occurrences": 3
    }
   },
   {
    "a": "rtynbirf",
-   "b": "global-practice-atlas",
+   "b": "singulyar",
    "kind": "mention",
    "weight": 3,
    "evidence": {
-    "quote": "ps://github.com/rtynbirf/runtime-protocol) | | Работать с атласами практик и отношений | [global-practice-atlas](https://github.com/rtynbirf/global-practice-atlas) · [relomat](https://github.com/rtynbi",
-    "occurrences": 3
-   }
-  },
-  {
-   "a": "rtynbirf",
-   "b": "relomat",
-   "kind": "mention",
-   "weight": 3,
-   "evidence": {
-    "quote": "отношений | [global-practice-atlas](https://github.com/rtynbirf/global-practice-atlas) · [relomat](https://github.com/rtynbirf/relomat) | | Увидеть дом как организм: рой, страж, свидетели",
+    "quote": "живой атлас](https://rtynbirf.github.io/phoenix-engine/) | | **Открыть офлайн-медиа** | [singulyar](https://github.com/rtynbirf/singulyar) · [витрина](https://rtynbirf.github.io/singulyar/",
     "occurrences": 3
    }
   },
@@ -4195,21 +4175,91 @@
   },
   {
    "a": "rtynbirf",
-   "b": "revo",
+   "b": "POLYMATH-ATLAS-GESTALT-CANON",
    "kind": "mention",
    "weight": 2,
    "evidence": {
-    "quote": "/div> <!--ФОРЖ:МУЗА:КОНЕЦ--> <!--ФОРЖ:ПАСПОРТ:НАЧАЛО--> <div align=\"center\"> <img src=\"revo-page.svg\" width=\"100%\" alt=\"РЕВО-паспорт страницы rtynbirf в каноне ORNAMENTAL MYTHO-REAL",
+    "quote": "| 06 | **Проверка и формализм** | [lean-canon](https://github.com/rtynbirf/lean-canon) · [POLYMATH-ATLAS-GESTALT-CANON](https://github.com/rtynbirf/POLYMATH-ATLAS-GESTALT-CANON) · [assembly-protocol](https://",
     "occurrences": 2
    }
   },
   {
    "a": "rtynbirf",
-   "b": "runtime-protocol",
+   "b": "assembly-protocol",
    "kind": "mention",
    "weight": 2,
    "evidence": {
-    "quote": "действие автономных компонентов | [cell-swarm](https://github.com/rtynbirf/cell-swarm) · [runtime-protocol](https://github.com/rtynbirf/runtime-protocol) | | Работать с атласами практик и отношени",
+    "quote": "OLYMATH-ATLAS-GESTALT-CANON](https://github.com/rtynbirf/POLYMATH-ATLAS-GESTALT-CANON) · [assembly-protocol](https://github.com/rtynbirf/assembly-protocol) | <!--ФОРЖ:ПАСПОРТ:НАЧАЛО--> <p align=\"c",
+    "occurrences": 2
+   }
+  },
+  {
+   "a": "rtynbirf",
+   "b": "code",
+   "kind": "mention",
+   "weight": 2,
+   "evidence": {
+    "quote": "дарт инструкций агентам («over 60k open-source projects», под эгидой Linux Foundation); **code.claude.com** — практики файлов памяти: «every line in it takes a little of Claude's atten",
+    "occurrences": 2
+   }
+  },
+  {
+   "a": "rtynbirf",
+   "b": "inv-automat",
+   "kind": "mention",
+   "weight": 2,
+   "evidence": {
+    "quote": "tral-browser) | | 05 | **Дом-автоматы** | [factum](https://github.com/rtynbirf/factum) · [inv-automat](https://github.com/rtynbirf/inv-automat) · [domovenok](https://github.com/rtynbirf/domov",
+    "occurrences": 2
+   }
+  },
+  {
+   "a": "rtynbirf",
+   "b": "lean-canon",
+   "kind": "mention",
+   "weight": 2,
+   "evidence": {
+    "quote": ") · [noosetka](https://github.com/rtynbirf/noosetka) | | 06 | **Проверка и формализм** | [lean-canon](https://github.com/rtynbirf/lean-canon) · [POLYMATH-ATLAS-GESTALT-CANON](https://github.",
+    "occurrences": 2
+   }
+  },
+  {
+   "a": "rtynbirf",
+   "b": "noosetka",
+   "kind": "mention",
+   "weight": 2,
+   "evidence": {
+    "quote": "/github.com/rtynbirf/inv-automat) · [domovenok](https://github.com/rtynbirf/domovenok) · [noosetka](https://github.com/rtynbirf/noosetka) | | 06 | **Проверка и формализм** | [lean-canon](h",
+    "occurrences": 2
+   }
+  },
+  {
+   "a": "rtynbirf",
+   "b": "phoenix-engine",
+   "kind": "mention",
+   "weight": 2,
+   "evidence": {
+    "quote": "s://github.com/rtynbirf/polymath-os) | | **Увидеть дом целиком** — карта, связи, время | [phoenix-engine · живой атлас](https://rtynbirf.github.io/phoenix-engine/) | | **Открыть офлайн-медиа** |",
+    "occurrences": 2
+   }
+  },
+  {
+   "a": "rtynbirf",
+   "b": "polymath-tools-atlas",
+   "kind": "mention",
+   "weight": 2,
+   "evidence": {
+    "quote": "x-engine) · [global-practice-atlas](https://github.com/rtynbirf/global-practice-atlas) · [polymath-tools-atlas](https://github.com/rtynbirf/polymath-tools-atlas) · [karta](https://github.com/rtynbirf/",
+    "occurrences": 2
+   }
+  },
+  {
+   "a": "rtynbirf",
+   "b": "revo",
+   "kind": "mention",
+   "weight": 2,
+   "evidence": {
+    "quote": "m/rtynbirf/assembly-protocol) | <!--ФОРЖ:ПАСПОРТ:НАЧАЛО--> <p align=\"center\"> <a href=\"revo-page.svg\"><img src=\"assets/face-stats.svg\" width=\"100%\" alt=\"ПАСПОРТ СТРАНИЦЫ · дом меряе",
     "occurrences": 2
    }
   },
@@ -6139,7 +6189,77 @@
    "kind": "mention",
    "weight": 1,
    "evidence": {
-    "quote": "hon - **cell-swarm** — 580 коммитов · Python - **markitdown** — 522 коммитов · Python - **H-PE11-PHOENIX** — 471 коммитов · Python <!--END_SWARM_SYNC--> <!--ФОРЖ:КАНОН-СИНТЕЗ:НАЧАЛО--> ## 🧬 КАН",
+    "quote": "hon - **cell-swarm** — 580 коммитов · Python - **markitdown** — 522 коммитов · Python - **H-PE11-PHOENIX** — 471 коммитов · Python <!--END_SWARM_SYNC--> <!--ФОРЖ:КАНОН-СИНТЕЗ:НАЧАЛО--> Дом проч",
+    "occurrences": 1
+   }
+  },
+  {
+   "a": "rtynbirf",
+   "b": "cell65-host",
+   "kind": "mention",
+   "weight": 1,
+   "evidence": {
+    "quote": "thub.com/rtynbirf/free-man) · [svobodny-dom](https://github.com/rtynbirf/svobodny-dom) · [cell65-host](https://github.com/rtynbirf/cell65-host) · [neutral-browser](https://github.com/rtynbirf",
+    "occurrences": 1
+   }
+  },
+  {
+   "a": "rtynbirf",
+   "b": "commons",
+   "kind": "mention",
+   "weight": 1,
+   "evidence": {
+    "quote": "https://github.com/rtynbirf/repo-doctrine). - Один организм из лучших открытых проектов: [commons](https://github.com/rtynbirf/commons). ## Документация профиля <!--ФОРЖ:КАРТА:НАЧАЛО-->",
+    "occurrences": 1
+   }
+  },
+  {
+   "a": "rtynbirf",
+   "b": "domovenok",
+   "kind": "mention",
+   "weight": 1,
+   "evidence": {
+    "quote": "//github.com/rtynbirf/factum) · [inv-automat](https://github.com/rtynbirf/inv-automat) · [domovenok](https://github.com/rtynbirf/domovenok) · [noosetka](https://github.com/rtynbirf/noosetka",
+    "occurrences": 1
+   }
+  },
+  {
+   "a": "rtynbirf",
+   "b": "factum",
+   "kind": "mention",
+   "weight": 1,
+   "evidence": {
+    "quote": "eutral-browser](https://github.com/rtynbirf/neutral-browser) | | 05 | **Дом-автоматы** | [factum](https://github.com/rtynbirf/factum) · [inv-automat](https://github.com/rtynbirf/inv-auto",
+    "occurrences": 1
+   }
+  },
+  {
+   "a": "rtynbirf",
+   "b": "free-man",
+   "kind": "mention",
+   "weight": 1,
+   "evidence": {
+    "quote": "atlas-llm](https://github.com/rtynbirf/voice-atlas-llm) | | 04 | **Браузер-автономия** | [free-man](https://github.com/rtynbirf/free-man) · [svobodny-dom](https://github.com/rtynbirf/svobo",
+    "occurrences": 1
+   }
+  },
+  {
+   "a": "rtynbirf",
+   "b": "global-practice-atlas",
+   "kind": "mention",
+   "weight": 1,
+   "evidence": {
+    "quote": "**Живой атлас и карты** | [phoenix-engine](https://github.com/rtynbirf/phoenix-engine) · [global-practice-atlas](https://github.com/rtynbirf/global-practice-atlas) · [polymath-tools-atlas](https://gith",
+    "occurrences": 1
+   }
+  },
+  {
+   "a": "rtynbirf",
+   "b": "karta",
+   "kind": "mention",
+   "weight": 1,
+   "evidence": {
+    "quote": "tice-atlas) · [polymath-tools-atlas](https://github.com/rtynbirf/polymath-tools-atlas) · [karta](https://github.com/rtynbirf/karta) | | 03 | **Медиа и голос** | [singulyar](https://gith",
     "occurrences": 1
    }
   },
@@ -6155,11 +6275,51 @@
   },
   {
    "a": "rtynbirf",
-   "b": "noosetka",
+   "b": "neutral-browser",
    "kind": "mention",
    "weight": 1,
    "evidence": {
-    "quote": "Бейдж-виджет (автопромер каждые 6 ч): <a href=\"https://github.com/rtynbirf/noosetka\"><b>noosetka</b></a> · живой пульт в реальном времени: <a href=\"https://rtynbirf.github.io/noosetka/",
+    "quote": "ub.com/rtynbirf/svobodny-dom) · [cell65-host](https://github.com/rtynbirf/cell65-host) · [neutral-browser](https://github.com/rtynbirf/neutral-browser) | | 05 | **Дом-автоматы** | [factum](https:",
+    "occurrences": 1
+   }
+  },
+  {
+   "a": "rtynbirf",
+   "b": "polymat-hive",
+   "kind": "mention",
+   "weight": 1,
+   "evidence": {
+    "quote": "/polymath-multiagent) · [universal-agent](https://github.com/rtynbirf/universal-agent) · [polymat-hive](https://github.com/rtynbirf/polymat-hive) | | 02 | **Живой атлас и карты** | [phoenix-en",
+    "occurrences": 1
+   }
+  },
+  {
+   "a": "rtynbirf",
+   "b": "polymath-multiagent",
+   "kind": "mention",
+   "weight": 1,
+   "evidence": {
+    "quote": "ные направления | # | Направление | Тела | |---|---|---| | 01 | **Автономные агенты** | [polymath-multiagent](https://github.com/rtynbirf/polymath-multiagent) · [universal-agent](https://github.com/",
+    "occurrences": 1
+   }
+  },
+  {
+   "a": "rtynbirf",
+   "b": "polymath-os",
+   "kind": "mention",
+   "weight": 1,
+   "evidence": {
+    "quote": "С чего начать | Маршрут | Вход | |---|---| | **Понять архитектуру** автономной среды | [polymath-os](https://github.com/rtynbirf/polymath-os) | | **Увидеть дом целиком** — карта, связи, вре",
+    "occurrences": 1
+   }
+  },
+  {
+   "a": "rtynbirf",
+   "b": "repo-doctrine",
+   "kind": "mention",
+   "weight": 1,
+   "evidence": {
+    "quote": "ла. - Правила дома: [ТРЕБОВАНИЯ-ДЛЯ-АГЕНТОВ](ТРЕБОВАНИЯ-ДЛЯ-АГЕНТОВ.md) · доктрина репо: [repo-doctrine](https://github.com/rtynbirf/repo-doctrine). - Один организм из лучших открытых проектов:",
     "occurrences": 1
    }
   },
@@ -6169,7 +6329,67 @@
    "kind": "mention",
    "weight": 1,
    "evidence": {
-    "quote": "/a> · живой пульт в реальном времени: <a href=\"https://rtynbirf.github.io/noosetka/\"><b>rtynbirf.github.io/noosetka</b></a> · карта: <a href=\"https://rtynbirf.github.io/singulyar/%D0%9D%D0%9E%D0",
+    "quote": "не декларируется: GHOST → WIRE → LIVE → READY, отказ → DEGRADED с причиной. Живой пульт: [rtynbirf.github.io/noosetka](https://rtynbirf.github.io/noosetka/) · [noosetka](https://github.com/rtynbirf/",
+    "occurrences": 1
+   }
+  },
+  {
+   "a": "rtynbirf",
+   "b": "rumu",
+   "kind": "mention",
+   "weight": 1,
+   "evidence": {
+    "quote": "karta) | | 03 | **Медиа и голос** | [singulyar](https://github.com/rtynbirf/singulyar) · [rumu](https://github.com/rtynbirf/rumu) · [ruvson-rse2](https://github.com/rtynbirf/ruvson-rse",
+    "occurrences": 1
+   }
+  },
+  {
+   "a": "rtynbirf",
+   "b": "runtime-protocol",
+   "kind": "mention",
+   "weight": 1,
+   "evidence": {
+    "quote": "singulyar/) | | **Изучить рой** | [cell-swarm](https://github.com/rtynbirf/cell-swarm) · [runtime-protocol](https://github.com/rtynbirf/runtime-protocol) | | **Проверить, что дом жив** | [Свидетел",
+    "occurrences": 1
+   }
+  },
+  {
+   "a": "rtynbirf",
+   "b": "ruvson",
+   "kind": "mention",
+   "weight": 1,
+   "evidence": {
+    "quote": "yar](https://github.com/rtynbirf/singulyar) · [rumu](https://github.com/rtynbirf/rumu) · [ruvson-rse2](https://github.com/rtynbirf/ruvson-rse2) · [voice-atlas-llm](https://github.com/rty",
+    "occurrences": 1
+   }
+  },
+  {
+   "a": "rtynbirf",
+   "b": "ruvson-rse2",
+   "kind": "mention",
+   "weight": 1,
+   "evidence": {
+    "quote": "yar](https://github.com/rtynbirf/singulyar) · [rumu](https://github.com/rtynbirf/rumu) · [ruvson-rse2](https://github.com/rtynbirf/ruvson-rse2) · [voice-atlas-llm](https://github.com/rtynbirf",
+    "occurrences": 1
+   }
+  },
+  {
+   "a": "rtynbirf",
+   "b": "svobodny-dom",
+   "kind": "mention",
+   "weight": 1,
+   "evidence": {
+    "quote": "llm) | | 04 | **Браузер-автономия** | [free-man](https://github.com/rtynbirf/free-man) · [svobodny-dom](https://github.com/rtynbirf/svobodny-dom) · [cell65-host](https://github.com/rtynbirf/ce",
+    "occurrences": 1
+   }
+  },
+  {
+   "a": "rtynbirf",
+   "b": "universal-agent",
+   "kind": "mention",
+   "weight": 1,
+   "evidence": {
+    "quote": "мные агенты** | [polymath-multiagent](https://github.com/rtynbirf/polymath-multiagent) · [universal-agent](https://github.com/rtynbirf/universal-agent) · [polymat-hive](https://github.com/rtynbir",
     "occurrences": 1
    }
   },
@@ -6179,7 +6399,7 @@
    "kind": "mention",
    "weight": 1,
    "evidence": {
-    "quote": "hub.com/rtynbirf/global-practice-atlas), [relomat](https://github.com/rtynbirf/relomat), [voice-atlas-llm](https://github.com/rtynbirf/voice-atlas-llm). ## Живой слой дома · свидетельства, не де",
+    "quote": "s://github.com/rtynbirf/rumu) · [ruvson-rse2](https://github.com/rtynbirf/ruvson-rse2) · [voice-atlas-llm](https://github.com/rtynbirf/voice-atlas-llm) | | 04 | **Браузер-автономия** | [free-man]",
     "occurrences": 1
    }
   },
