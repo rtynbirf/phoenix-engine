@@ -12,7 +12,8 @@ SKIP_CANON = C.SKIP_CANON
 
 def wave_of(name, created):
     if name in SKIP_CANON: return "штандарты канона (раунды 8–12)"
-    return ("r28+ ПОПОЛНЕНИЕ (смысловые сцены + полное платье)" if (created or "") >= "2026-11-28"
+    return ("r37-ФЕНИКС (живой атлас Универсума)" if (created or "") >= "2026-12-01"
+            else "r28+ ПОПОЛНЕНИЕ (смысловые сцены + полное платье)" if (created or "") >= "2026-11-28"
             else "r21b-СМЫСЛ + r22-ОДЕВКА (превью + платье)")
 
 def main():
