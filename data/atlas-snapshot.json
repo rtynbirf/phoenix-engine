@@ -1,12 +1,12 @@
 {
  "schema": "atlas-snapshot/v1",
  "owner": "rtynbirf",
- "generated_utc": "2026-12-02T19:22:12Z",
+ "generated_utc": "2026-12-04T04:39:48Z",
  "source": "GitHub REST API v3 · данные собраны в доверенном процессе, без секретов в браузере",
  "edge_rule": "связь = упоминание имени тела в README другого тела; каждая связь несёт цитату-доказательство",
  "counts": {
   "repos": 91,
-  "edges": 437,
+  "edges": 436,
   "archived": 1
  },
  "schools": [
@@ -95,7 +95,7 @@
     "pid1"
    ],
    "created": "2026-11-06",
-   "pushed": "2026-12-02",
+   "pushed": "2026-12-03",
    "branch": "main",
    "archived": false,
    "school": "МОРИСС · РАППОРТ",
@@ -103,8 +103,8 @@
    "stats": {
     "files": 138,
     "dirs": 22,
-    "commits": 671,
-    "updated": "2026-12-02",
+    "commits": 683,
+    "updated": "2026-12-03",
     "releases": 1
    },
    "url": "https://github.com/rtynbirf/.github",
@@ -120,7 +120,7 @@
     "supervisor"
    ],
    "created": "2026-11-06",
-   "pushed": "2026-12-02",
+   "pushed": "2026-12-03",
    "branch": "main",
    "archived": false,
    "school": "РАДАР-ГЛАЗ",
@@ -146,7 +146,7 @@
     "verification"
    ],
    "created": "2026-11-19",
-   "pushed": "2026-12-02",
+   "pushed": "2026-12-03",
    "branch": "main",
    "archived": false,
    "school": "КУЗНЯ ПОЛИМАТ",
@@ -173,7 +173,7 @@
     "swarm-cell"
    ],
    "created": "2026-11-07",
-   "pushed": "2026-12-02",
+   "pushed": "2026-12-03",
    "branch": "main",
    "archived": false,
    "school": "КЛАДКА RUST",
@@ -201,7 +201,7 @@
     "swarm"
    ],
    "created": "2026-11-04",
-   "pushed": "2026-12-02",
+   "pushed": "2026-12-03",
    "branch": "main",
    "archived": false,
    "school": "ПОЛЛОК · РОЙ",
@@ -228,7 +228,7 @@
     "pid1"
    ],
    "created": "2026-09-30",
-   "pushed": "2026-12-02",
+   "pushed": "2026-12-03",
    "branch": "main",
    "archived": false,
    "school": "КАЛДЕР · МОБИЛЬ",
@@ -254,7 +254,7 @@
     "tools"
    ],
    "created": "2026-11-16",
-   "pushed": "2026-12-02",
+   "pushed": "2026-12-03",
    "branch": "main",
    "archived": false,
    "school": "КУЗНЯ ПОЛИМАТ",
@@ -279,7 +279,7 @@
     "self-hosted"
    ],
    "created": "2026-11-10",
-   "pushed": "2026-12-02",
+   "pushed": "2026-12-03",
    "branch": "main",
    "archived": false,
    "school": "КОММУТАТОР",
@@ -306,7 +306,7 @@
     "python"
    ],
    "created": "2026-11-01",
-   "pushed": "2026-12-02",
+   "pushed": "2026-12-03",
    "branch": "main",
    "archived": false,
    "school": "КРУГЛЫЙ СТОЛ",
@@ -359,7 +359,7 @@
     "ssot"
    ],
    "created": "2026-11-19",
-   "pushed": "2026-12-02",
+   "pushed": "2026-12-03",
    "branch": "main",
    "archived": false,
    "school": "КУЗНЯ ПОЛИМАТ",
@@ -386,7 +386,7 @@
     "typescript"
    ],
    "created": "2026-11-10",
-   "pushed": "2026-12-02",
+   "pushed": "2026-12-03",
    "branch": "main",
    "archived": false,
    "school": "ШАГАЛ · ПОЛЁТ",
@@ -411,7 +411,7 @@
     "pid1"
    ],
    "created": "2026-11-10",
-   "pushed": "2026-12-02",
+   "pushed": "2026-12-03",
    "branch": "main",
    "archived": false,
    "school": "ЭНСО · КИСТЬ",
@@ -438,7 +438,7 @@
     "ritual"
    ],
    "created": "2026-11-10",
-   "pushed": "2026-12-02",
+   "pushed": "2026-12-03",
    "branch": "main",
    "archived": false,
    "school": "КЛИМТ · ЗОЛОТАЯ ФАЗА",
@@ -466,7 +466,7 @@
     "windows"
    ],
    "created": "2026-11-01",
-   "pushed": "2026-12-02",
+   "pushed": "2026-12-03",
    "branch": "main",
    "archived": false,
    "school": "ВЕРСТАК",
@@ -496,7 +496,7 @@
     "zero-trust"
    ],
    "created": "2026-11-13",
-   "pushed": "2026-12-02",
+   "pushed": "2026-12-03",
    "branch": "main",
    "archived": false,
    "school": "КУЗНЯ ПОЛИМАТ",
@@ -524,7 +524,7 @@
     "svod"
    ],
    "created": "2026-11-07",
-   "pushed": "2026-12-02",
+   "pushed": "2026-12-03",
    "branch": "main",
    "archived": false,
    "school": "КУПОЛ БРУНЕЛЛЕСКИ",
@@ -549,7 +549,7 @@
     "pid1"
    ],
    "created": "2026-11-10",
-   "pushed": "2026-12-02",
+   "pushed": "2026-12-03",
    "branch": "main",
    "archived": false,
    "school": "МИНАРД · ПОТОК",
@@ -574,7 +574,7 @@
     "pid1"
    ],
    "created": "2026-11-10",
-   "pushed": "2026-12-02",
+   "pushed": "2026-12-03",
    "branch": "main",
    "archived": false,
    "school": "АР-ДЕКО",
@@ -600,7 +600,7 @@
     "python"
    ],
    "created": "2026-11-25",
-   "pushed": "2026-12-02",
+   "pushed": "2026-12-03",
    "branch": "main",
    "archived": false,
    "school": "КУЗНЯ ПОЛИМАТ",
@@ -627,7 +627,7 @@
     "static-host"
    ],
    "created": "2026-11-15",
-   "pushed": "2026-12-02",
+   "pushed": "2026-12-03",
    "branch": "main",
    "archived": false,
    "school": "КУЗНЯ ПОЛИМАТ",
@@ -659,7 +659,7 @@
     "tracker-blocker"
    ],
    "created": "2026-11-12",
-   "pushed": "2026-12-02",
+   "pushed": "2026-12-03",
    "branch": "main",
    "archived": false,
    "school": "ПРОЁМ СВЕТА",
@@ -691,7 +691,7 @@
     "witness"
    ],
    "created": "2026-11-28",
-   "pushed": "2026-12-02",
+   "pushed": "2026-12-03",
    "branch": "main",
    "archived": false,
    "school": "КУЗНЯ · FORGE",
@@ -717,7 +717,7 @@
     "pid1"
    ],
    "created": "2026-11-10",
-   "pushed": "2026-12-02",
+   "pushed": "2026-12-03",
    "branch": "main",
    "archived": false,
    "school": "ПЕРВОПЕЧАТНИК",
@@ -745,7 +745,7 @@
     "runbook"
    ],
    "created": "2026-10-31",
-   "pushed": "2026-12-02",
+   "pushed": "2026-12-03",
    "branch": "main",
    "archived": false,
    "school": "ЧЕРТЁЖ-РУНБУК",
@@ -774,7 +774,7 @@
     "typed-relations"
    ],
    "created": "2026-11-20",
-   "pushed": "2026-12-02",
+   "pushed": "2026-12-03",
    "branch": "main",
    "archived": false,
    "school": "КУЗНЯ ПОЛИМАТ",
@@ -802,7 +802,7 @@
     "video-platforms"
    ],
    "created": "2026-10-25",
-   "pushed": "2026-12-02",
+   "pushed": "2026-12-03",
    "branch": "main",
    "archived": false,
    "school": "КАРТА ЭФИРА",
@@ -829,7 +829,7 @@
     "winpe"
    ],
    "created": "2026-10-20",
-   "pushed": "2026-12-02",
+   "pushed": "2026-12-03",
    "branch": "main",
    "archived": false,
    "school": "ФЕНИКС АР-НУВО",
@@ -837,7 +837,7 @@
    "stats": {
     "files": 223,
     "dirs": 26,
-    "commits": 494,
+    "commits": 497,
     "updated": "2026-12-02",
     "releases": 14
    },
@@ -857,7 +857,7 @@
     "sharding"
    ],
    "created": "2026-11-13",
-   "pushed": "2026-12-02",
+   "pushed": "2026-12-03",
    "branch": "main",
    "archived": false,
    "school": "КУЗНЯ ПОЛИМАТ",
@@ -883,7 +883,7 @@
     "ssot"
    ],
    "created": "2026-11-11",
-   "pushed": "2026-12-02",
+   "pushed": "2026-12-04",
    "branch": "main",
    "archived": false,
    "school": "ШВЕЙЦАРСКАЯ ШКОЛА",
@@ -891,8 +891,8 @@
    "stats": {
     "files": 78,
     "dirs": 17,
-    "commits": 467,
-    "updated": "2026-12-02",
+    "commits": 489,
+    "updated": "2026-12-04",
     "releases": 2
    },
    "url": "https://github.com/rtynbirf/index",
@@ -909,7 +909,7 @@
     "state-machine"
    ],
    "created": "2026-11-20",
-   "pushed": "2026-12-02",
+   "pushed": "2026-12-03",
    "branch": "main",
    "archived": false,
    "school": "КУЗНЯ ПОЛИМАТ",
@@ -941,7 +941,7 @@
     "stdlib-only"
    ],
    "created": "2026-11-17",
-   "pushed": "2026-12-02",
+   "pushed": "2026-12-03",
    "branch": "main",
    "archived": false,
    "school": "КУЗНЯ ПОЛИМАТ",
@@ -968,7 +968,7 @@
     "webaudio"
    ],
    "created": "2026-10-28",
-   "pushed": "2026-12-02",
+   "pushed": "2026-12-03",
    "branch": "main",
    "archived": false,
    "school": "СЦЕНА СОФИТОВ",
@@ -995,7 +995,7 @@
     "ssot"
    ],
    "created": "2026-11-16",
-   "pushed": "2026-12-02",
+   "pushed": "2026-12-03",
    "branch": "main",
    "archived": false,
    "school": "КУЗНЯ ПОЛИМАТ",
@@ -1015,7 +1015,7 @@
     "reference"
    ],
    "created": "2026-11-16",
-   "pushed": "2026-12-02",
+   "pushed": "2026-12-03",
    "branch": "main",
    "archived": false,
    "school": "КУЗНЯ ПОЛИМАТ",
@@ -1042,7 +1042,7 @@
     "state-machine"
    ],
    "created": "2026-11-10",
-   "pushed": "2026-12-02",
+   "pushed": "2026-12-03",
    "branch": "main",
    "archived": false,
    "school": "ТЁРНЕР · ВИХРЬ",
@@ -1050,8 +1050,8 @@
    "stats": {
     "files": 93,
     "dirs": 17,
-    "commits": 396,
-    "updated": "2026-12-02",
+    "commits": 401,
+    "updated": "2026-12-03",
     "releases": 1
    },
    "url": "https://github.com/rtynbirf/khozyain",
@@ -1069,7 +1069,7 @@
     "typography"
    ],
    "created": "2026-11-06",
-   "pushed": "2026-12-02",
+   "pushed": "2026-12-03",
    "branch": "main",
    "archived": false,
    "school": "ВАВИЛОН · СТРОКИ",
@@ -1095,7 +1095,7 @@
     "pid1"
    ],
    "created": "2026-11-10",
-   "pushed": "2026-12-02",
+   "pushed": "2026-12-03",
    "branch": "main",
    "archived": false,
    "school": "AGNES MARTIN",
@@ -1154,7 +1154,7 @@
     "sha256"
    ],
    "created": "2026-11-16",
-   "pushed": "2026-12-02",
+   "pushed": "2026-12-03",
    "branch": "main",
    "archived": false,
    "school": "КУЗНЯ ПОЛИМАТ",
@@ -1180,7 +1180,7 @@
     "testing"
    ],
    "created": "2026-11-18",
-   "pushed": "2026-12-02",
+   "pushed": "2026-12-03",
    "branch": "main",
    "archived": false,
    "school": "КУЗНЯ ПОЛИМАТ",
@@ -1206,7 +1206,7 @@
     "python"
    ],
    "created": "2026-11-10",
-   "pushed": "2026-12-02",
+   "pushed": "2026-12-03",
    "branch": "main",
    "archived": false,
    "school": "СИНТАКС-ДРЕВО",
@@ -1264,7 +1264,7 @@
     "snapshot"
    ],
    "created": "2026-11-25",
-   "pushed": "2026-12-02",
+   "pushed": "2026-12-03",
    "branch": "main",
    "archived": false,
    "school": "КУЗНЯ ПОЛИМАТ",
@@ -1272,8 +1272,8 @@
    "stats": {
     "files": 32,
     "dirs": 5,
-    "commits": 102,
-    "updated": "2026-12-02",
+    "commits": 115,
+    "updated": "2026-12-03",
     "releases": 1
    },
    "url": "https://github.com/rtynbirf/meta",
@@ -1296,7 +1296,7 @@
     "snapshot"
    ],
    "created": "2026-11-22",
-   "pushed": "2026-12-02",
+   "pushed": "2026-12-03",
    "branch": "main",
    "archived": false,
    "school": "КУЗНЯ ПОЛИМАТ",
@@ -1318,6 +1318,7 @@
     "archive",
     "backup",
     "mirror",
+    "pid1",
     "polimat",
     "vault"
    ],
@@ -1351,7 +1352,7 @@
     "witness"
    ],
    "created": "2026-11-27",
-   "pushed": "2026-12-02",
+   "pushed": "2026-12-03",
    "branch": "main",
    "archived": false,
    "school": "КУЗНЯ ПОЛИМАТ",
@@ -1376,7 +1377,7 @@
     "privacy"
    ],
    "created": "2026-11-04",
-   "pushed": "2026-12-02",
+   "pushed": "2026-12-03",
    "branch": "main",
    "archived": false,
    "school": "МАГРИТТ · АРКАДА",
@@ -1403,7 +1404,7 @@
     "worlds"
    ],
    "created": "2026-11-25",
-   "pushed": "2026-12-02",
+   "pushed": "2026-12-03",
    "branch": "main",
    "archived": false,
    "school": "КУЗНЯ ПОЛИМАТ",
@@ -1431,7 +1432,7 @@
     "singularity"
    ],
    "created": "2026-10-28",
-   "pushed": "2026-12-02",
+   "pushed": "2026-12-03",
    "branch": "main",
    "archived": false,
    "school": "МАЛЕВИЧ · БЕЛОЕ",
@@ -1458,7 +1459,7 @@
     "windows"
    ],
    "created": "2026-10-28",
-   "pushed": "2026-12-02",
+   "pushed": "2026-12-03",
    "branch": "main",
    "archived": false,
    "school": "КУЗНЯ",
@@ -1481,6 +1482,7 @@
     "github-pages",
     "interactive",
     "knowledge-graph",
+    "pid1",
     "polimat",
     "provenance",
     "vanilla-js"
@@ -1513,7 +1515,7 @@
     "python"
    ],
    "created": "2026-11-07",
-   "pushed": "2026-12-02",
+   "pushed": "2026-12-03",
    "branch": "main",
    "archived": false,
    "school": "КЛЕЕ · ЛИНИЯ",
@@ -1540,7 +1542,7 @@
     "verification"
    ],
    "created": "2026-11-04",
-   "pushed": "2026-12-02",
+   "pushed": "2026-12-03",
    "branch": "main",
    "archived": false,
    "school": "БРУТАЛ · 174",
@@ -1572,7 +1574,7 @@
     "russian"
    ],
    "created": "2026-11-10",
-   "pushed": "2026-12-02",
+   "pushed": "2026-12-03",
    "branch": "main",
    "archived": false,
    "school": "УЛЕЙ",
@@ -1599,7 +1601,7 @@
     "polymath"
    ],
    "created": "2026-11-10",
-   "pushed": "2026-12-02",
+   "pushed": "2026-12-03",
    "branch": "main",
    "archived": false,
    "school": "ПОРТОЛАН · КАРТА",
@@ -1624,7 +1626,7 @@
     "polymath"
    ],
    "created": "2026-11-10",
-   "pushed": "2026-12-02",
+   "pushed": "2026-12-03",
    "branch": "main",
    "archived": false,
    "school": "КАНОН ПРОПОРЦИЙ",
@@ -1649,7 +1651,7 @@
     "polymath"
    ],
    "created": "2026-11-04",
-   "pushed": "2026-12-02",
+   "pushed": "2026-12-03",
    "branch": "main",
    "archived": false,
    "school": "CELESTIAL CHART",
@@ -1674,7 +1676,7 @@
     "polymat"
    ],
    "created": "2026-11-10",
-   "pushed": "2026-12-02",
+   "pushed": "2026-12-03",
    "branch": "main",
    "archived": false,
    "school": "ВИТРУВИЙ · ЧЕРТЁЖ",
@@ -1702,7 +1704,7 @@
     "python"
    ],
    "created": "2026-11-07",
-   "pushed": "2026-12-02",
+   "pushed": "2026-12-03",
    "branch": "main",
    "archived": false,
    "school": "ЛОЗА ГЕНАРАЦИЙ",
@@ -1727,7 +1729,7 @@
     "python"
    ],
    "created": "2026-11-10",
-   "pushed": "2026-12-02",
+   "pushed": "2026-12-03",
    "branch": "main",
    "archived": false,
    "school": "ЛИСИЦКИЙ · КЛИН",
@@ -1756,7 +1758,7 @@
     "sovereignty"
    ],
    "created": "2026-10-16",
-   "pushed": "2026-12-02",
+   "pushed": "2026-12-03",
    "branch": "main",
    "archived": false,
    "school": "МАШИННАЯ МАНДАЛА",
@@ -1764,8 +1766,8 @@
    "stats": {
     "files": 493,
     "dirs": 88,
-    "commits": 471,
-    "updated": "2026-12-02",
+    "commits": 477,
+    "updated": "2026-12-03",
     "releases": 46
    },
    "url": "https://github.com/rtynbirf/polymath-os",
@@ -1783,7 +1785,7 @@
     "theorem-proving"
    ],
    "created": "2026-11-09",
-   "pushed": "2026-12-02",
+   "pushed": "2026-12-03",
    "branch": "main",
    "archived": false,
    "school": "ВАЗАРЕРИ · ТУННЕЛЬ",
@@ -1808,7 +1810,7 @@
     "polymath"
    ],
    "created": "2026-11-05",
-   "pushed": "2026-12-02",
+   "pushed": "2026-12-03",
    "branch": "main",
    "archived": false,
    "school": "ДЮРЕР · ВИТРИНА",
@@ -1834,7 +1836,7 @@
     "python"
    ],
    "created": "2026-11-04",
-   "pushed": "2026-12-02",
+   "pushed": "2026-12-03",
    "branch": "main",
    "archived": false,
    "school": "КРАСНАЯ НИТЬ",
@@ -1860,7 +1862,7 @@
     "vault"
    ],
    "created": "2026-11-07",
-   "pushed": "2026-12-02",
+   "pushed": "2026-12-03",
    "branch": "main",
    "archived": false,
    "school": "ПИРАНЕЗИ · СВОДЫ",
@@ -1886,7 +1888,7 @@
     "typed-relations"
    ],
    "created": "2026-11-20",
-   "pushed": "2026-12-02",
+   "pushed": "2026-12-03",
    "branch": "main",
    "archived": false,
    "school": "КУЗНЯ ПОЛИМАТ",
@@ -1913,7 +1915,7 @@
     "rent"
    ],
    "created": "2026-11-04",
-   "pushed": "2026-12-02",
+   "pushed": "2026-12-03",
    "branch": "main",
    "archived": false,
    "school": "ДА ВИНЧИ · МЕХАНИЗМ",
@@ -1941,16 +1943,16 @@
     "python"
    ],
    "created": "2026-10-31",
-   "pushed": "2026-12-02",
+   "pushed": "2026-12-03",
    "branch": "main",
    "archived": false,
    "school": "СТЕЛА ЗАКОНА",
    "wave": "r21b-СМЫСЛ + r22-ОДЕВКА (превью + платье)",
    "stats": {
-    "files": 135,
+    "files": 142,
     "dirs": 13,
-    "commits": 472,
-    "updated": "2026-12-02",
+    "commits": 540,
+    "updated": "2026-12-03",
     "releases": 1
    },
    "url": "https://github.com/rtynbirf/repo-doctrine",
@@ -1967,7 +1969,7 @@
     "template"
    ],
    "created": "2026-11-18",
-   "pushed": "2026-12-02",
+   "pushed": "2026-12-03",
    "branch": "main",
    "archived": false,
    "school": "КУЗНЯ ПОЛИМАТ",
@@ -1993,7 +1995,7 @@
     "revo"
    ],
    "created": "2026-11-08",
-   "pushed": "2026-12-02",
+   "pushed": "2026-12-03",
    "branch": "main",
    "archived": false,
    "school": "БАУХАУС · АЛЬБЕРС",
@@ -2001,7 +2003,7 @@
    "stats": {
     "files": 292,
     "dirs": 44,
-    "commits": 248,
+    "commits": 251,
     "updated": "2026-12-02",
     "releases": 1
    },
@@ -2023,7 +2025,7 @@
     "swarm"
    ],
    "created": "2026-11-07",
-   "pushed": "2026-12-02",
+   "pushed": "2026-12-03",
    "branch": "main",
    "archived": false,
    "school": "ФРИДРИХ · ПУТНИК",
@@ -2031,8 +2033,8 @@
    "stats": {
     "files": 194,
     "dirs": 17,
-    "commits": 898,
-    "updated": "2026-12-02",
+    "commits": 914,
+    "updated": "2026-12-03",
     "releases": 1
    },
    "url": "https://github.com/rtynbirf/rtynbirf",
@@ -2048,7 +2050,7 @@
     "player"
    ],
    "created": "2026-10-24",
-   "pushed": "2026-12-02",
+   "pushed": "2026-12-03",
    "branch": "main",
    "archived": false,
    "school": "ХОКУСАЙ · ВОЛНА",
@@ -2079,7 +2081,7 @@
     "webtorrent"
    ],
    "created": "2026-11-07",
-   "pushed": "2026-12-02",
+   "pushed": "2026-12-03",
    "branch": "main",
    "archived": false,
    "school": "САРКОФАГ · УДЖАТ",
@@ -2106,7 +2108,7 @@
     "swarm"
    ],
    "created": "2026-11-06",
-   "pushed": "2026-12-02",
+   "pushed": "2026-12-03",
    "branch": "main",
    "archived": false,
    "school": "ОСЦИЛЛОГРАФ",
@@ -2131,7 +2133,7 @@
     "ruvson"
    ],
    "created": "2026-11-10",
-   "pushed": "2026-12-02",
+   "pushed": "2026-12-03",
    "branch": "main",
    "archived": false,
    "school": "ВАН ГОГ · ВИХРЬ",
@@ -2158,7 +2160,7 @@
     "songwriting"
    ],
    "created": "2026-10-27",
-   "pushed": "2026-12-02",
+   "pushed": "2026-12-03",
    "branch": "main",
    "archived": false,
    "school": "АРАБЕСКА СТРОК",
@@ -2166,7 +2168,7 @@
    "stats": {
     "files": 674,
     "dirs": 41,
-    "commits": 255,
+    "commits": 260,
     "updated": "2026-12-02",
     "releases": 3
    },
@@ -2185,7 +2187,7 @@
     "songwriting"
    ],
    "created": "2026-10-28",
-   "pushed": "2026-12-02",
+   "pushed": "2026-12-03",
    "branch": "main",
    "archived": false,
    "school": "НОТЫ-ЛЕНТЫ",
@@ -2211,7 +2213,7 @@
     "ruvson"
    ],
    "created": "2026-10-01",
-   "pushed": "2026-12-02",
+   "pushed": "2026-12-03",
    "branch": "rumu",
    "archived": false,
    "school": "КАНДИНСКИЙ · КОМПОЗИЦИЯ",
@@ -2245,7 +2247,7 @@
     "singulyar"
    ],
    "created": "2026-11-15",
-   "pushed": "2026-12-02",
+   "pushed": "2026-12-03",
    "branch": "main",
    "archived": false,
    "school": "КУЗНЯ ПОЛИМАТ",
@@ -2273,7 +2275,7 @@
     "qwen"
    ],
    "created": "2026-10-02",
-   "pushed": "2026-12-02",
+   "pushed": "2026-12-03",
    "branch": "main",
    "archived": false,
    "school": "ПРОФИЛЬ-СОЗВЕЗДИЕ",
@@ -2296,6 +2298,7 @@
     "browser-extension",
     "chrome",
     "house",
+    "pid1",
     "shield"
    ],
    "created": "2026-12-01",
@@ -2325,7 +2328,7 @@
     "task-scheduling"
    ],
    "created": "2026-11-04",
-   "pushed": "2026-12-02",
+   "pushed": "2026-12-03",
    "branch": "main",
    "archived": false,
    "school": "ДРЕВО ЗАДАЧ",
@@ -2350,7 +2353,7 @@
     "uace"
    ],
    "created": "2026-11-10",
-   "pushed": "2026-12-02",
+   "pushed": "2026-12-03",
    "branch": "main",
    "archived": false,
    "school": "МОНДРИАН · БУГИ",
@@ -2379,7 +2382,7 @@
     "userscript"
    ],
    "created": "2026-11-04",
-   "pushed": "2026-12-02",
+   "pushed": "2026-12-03",
    "branch": "main",
    "archived": false,
    "school": "ПЕРФОКАРТА",
@@ -2408,7 +2411,7 @@
     "userscript"
    ],
    "created": "2026-11-10",
-   "pushed": "2026-12-02",
+   "pushed": "2026-12-03",
    "branch": "main",
    "archived": false,
    "school": "ТАТЛИН · БАШНЯ",
@@ -2464,7 +2467,7 @@
     "voice-cloning"
    ],
    "created": "2026-10-26",
-   "pushed": "2026-12-02",
+   "pushed": "2026-12-03",
    "branch": "main",
    "archived": false,
    "school": "АРФА ГОЛОСОВ",
@@ -2491,7 +2494,7 @@
     "web-history"
    ],
    "created": "2026-11-06",
-   "pushed": "2026-12-02",
+   "pushed": "2026-12-03",
    "branch": "main",
    "archived": false,
    "school": "РЕКА ВЕБА",
@@ -2518,7 +2521,7 @@
     "windows"
    ],
    "created": "2026-10-30",
-   "pushed": "2026-12-02",
+   "pushed": "2026-12-03",
    "branch": "main",
    "archived": false,
    "school": "АРКАДА ЭПОХ",
@@ -2546,7 +2549,7 @@
     "typography"
    ],
    "created": "2026-11-10",
-   "pushed": "2026-12-02",
+   "pushed": "2026-12-03",
    "branch": "main",
    "archived": false,
    "school": "КОЛОННА ПИСЬМЕН",
@@ -3855,6 +3858,16 @@
   },
   {
    "a": "rtynbirf",
+   "b": "revo",
+   "kind": "mention",
+   "weight": 3,
+   "evidence": {
+    "quote": "m/rtynbirf/assembly-protocol) | <!--ФОРЖ:ПАСПОРТ:НАЧАЛО--> <p align=\"center\"> <a href=\"revo-page.svg\"><img src=\"assets/face-stats.svg\" width=\"100%\" alt=\"ПАСПОРТ СТРАНИЦЫ · дом меряе",
+    "occurrences": 3
+   }
+  },
+  {
+   "a": "rtynbirf",
    "b": "singulyar",
    "kind": "mention",
    "weight": 3,
@@ -4255,11 +4268,11 @@
   },
   {
    "a": "rtynbirf",
-   "b": "revo",
+   "b": "repo-doctrine",
    "kind": "mention",
    "weight": 2,
    "evidence": {
-    "quote": "m/rtynbirf/assembly-protocol) | <!--ФОРЖ:ПАСПОРТ:НАЧАЛО--> <p align=\"center\"> <a href=\"revo-page.svg\"><img src=\"assets/face-stats.svg\" width=\"100%\" alt=\"ПАСПОРТ СТРАНИЦЫ · дом меряе",
+    "quote": "Python - **.github** — 679 коммитов · Python - **cell-swarm** — 605 коммитов · Python - **repo-doctrine** — 526 коммитов · Python - **markitdown** — 526 коммитов · Python <!--END_SWARM_SYNC-->",
     "occurrences": 2
    }
   },
@@ -6179,17 +6192,7 @@
    "kind": "mention",
    "weight": 1,
    "evidence": {
-    "quote": "**Топ-5 репо по коммитам (видимая работа):** - **rtynbirf** — 838 коммитов · Python - **.github** — 648 коммитов · Python - **cell-swarm** — 580 коммитов · Python - **markitdown** — 522",
-    "occurrences": 1
-   }
-  },
-  {
-   "a": "rtynbirf",
-   "b": "H-PE11-PHOENIX",
-   "kind": "mention",
-   "weight": 1,
-   "evidence": {
-    "quote": "hon - **cell-swarm** — 580 коммитов · Python - **markitdown** — 522 коммитов · Python - **H-PE11-PHOENIX** — 471 коммитов · Python <!--END_SWARM_SYNC--> <!--ФОРЖ:КАНОН-СИНТЕЗ:НАЧАЛО--> Дом проч",
+    "quote": "**Топ-5 репо по коммитам (видимая работа):** - **rtynbirf** — 915 коммитов · Python - **.github** — 679 коммитов · Python - **cell-swarm** — 605 коммитов · Python - **repo-doctrine** —",
     "occurrences": 1
    }
   },
@@ -6269,7 +6272,7 @@
    "kind": "mention",
    "weight": 1,
    "evidence": {
-    "quote": "Python - **.github** — 648 коммитов · Python - **cell-swarm** — 580 коммитов · Python - **markitdown** — 522 коммитов · Python - **H-PE11-PHOENIX** — 471 коммитов · Python <!--END_SWARM_SYNC",
+    "quote": "- **cell-swarm** — 605 коммитов · Python - **repo-doctrine** — 526 коммитов · Python - **markitdown** — 526 коммитов · Python <!--END_SWARM_SYNC--> <!--ФОРЖ:КАНОН-СИНТЕЗ:НАЧАЛО--> Дом проч",
     "occurrences": 1
    }
   },
@@ -6310,16 +6313,6 @@
    "weight": 1,
    "evidence": {
     "quote": "С чего начать | Маршрут | Вход | |---|---| | **Понять архитектуру** автономной среды | [polymath-os](https://github.com/rtynbirf/polymath-os) | | **Увидеть дом целиком** — карта, связи, вре",
-    "occurrences": 1
-   }
-  },
-  {
-   "a": "rtynbirf",
-   "b": "repo-doctrine",
-   "kind": "mention",
-   "weight": 1,
-   "evidence": {
-    "quote": "ла. - Правила дома: [ТРЕБОВАНИЯ-ДЛЯ-АГЕНТОВ](ТРЕБОВАНИЯ-ДЛЯ-АГЕНТОВ.md) · доктрина репо: [repo-doctrine](https://github.com/rtynbirf/repo-doctrine). - Один организм из лучших открытых проектов:",
     "occurrences": 1
    }
   },
