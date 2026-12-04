@@ -1,7 +1,7 @@
 name: ATLAS · живой индекс
 on:
   schedule:
-    - cron: "30 3 * * *"
+    - cron: "45 5 * * *" * * *"
   workflow_dispatch:
 permissions:
   contents: write
