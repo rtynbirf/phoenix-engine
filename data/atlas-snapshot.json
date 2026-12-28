@@ -1,12 +1,12 @@
 {
  "schema": "atlas-snapshot/v1",
  "owner": "rtynbirf",
- "generated_utc": "2026-12-27T12:08:30Z",
+ "generated_utc": "2026-12-28T14:52:33Z",
  "source": "GitHub REST API v3 · данные собраны в доверенном процессе, без секретов в браузере",
  "edge_rule": "связь = упоминание имени тела в README другого тела; каждая связь несёт цитату-доказательство",
  "counts": {
-  "repos": 93,
-  "edges": 430,
+  "repos": 94,
+  "edges": 434,
   "archived": 0
  },
  "schools": [
@@ -82,7 +82,7 @@
  ],
  "created_range": [
   "2026-09-30",
-  "2026-12-27"
+  "2026-12-28"
  ],
  "repos": [
   {
@@ -95,7 +95,7 @@
     "pid1"
    ],
    "created": "2026-11-06",
-   "pushed": "2026-12-27",
+   "pushed": "2026-12-28",
    "branch": "main",
    "archived": false,
    "school": "МОРИСС · РАППОРТ",
@@ -103,8 +103,8 @@
    "stats": {
     "files": 231,
     "dirs": 39,
-    "commits": 1686,
-    "updated": "2026-12-27",
+    "commits": 1734,
+    "updated": "2026-12-28",
     "releases": 1
    },
    "url": "https://github.com/rtynbirf/.github",
@@ -120,7 +120,7 @@
     "supervisor"
    ],
    "created": "2026-11-06",
-   "pushed": "2026-12-27",
+   "pushed": "2026-12-28",
    "branch": "main",
    "archived": false,
    "school": "РАДАР-ГЛАЗ",
@@ -128,8 +128,8 @@
    "stats": {
     "files": 219,
     "dirs": 36,
-    "commits": 658,
-    "updated": "2026-12-27",
+    "commits": 680,
+    "updated": "2026-12-28",
     "releases": 5
    },
    "url": "https://github.com/rtynbirf/agryp",
@@ -146,7 +146,7 @@
     "verification"
    ],
    "created": "2026-11-19",
-   "pushed": "2026-12-27",
+   "pushed": "2026-12-28",
    "branch": "main",
    "archived": false,
    "school": "КУЗНЯ ПОЛИМАТ",
@@ -154,8 +154,8 @@
    "stats": {
     "files": 87,
     "dirs": 13,
-    "commits": 556,
-    "updated": "2026-12-27",
+    "commits": 579,
+    "updated": "2026-12-28",
     "releases": 1
    },
    "url": "https://github.com/rtynbirf/assembly-protocol",
@@ -173,7 +173,7 @@
     "swarm-cell"
    ],
    "created": "2026-11-07",
-   "pushed": "2026-12-27",
+   "pushed": "2026-12-28",
    "branch": "main",
    "archived": false,
    "school": "КЛАДКА RUST",
@@ -181,8 +181,8 @@
    "stats": {
     "files": 69,
     "dirs": 14,
-    "commits": 612,
-    "updated": "2026-12-27",
+    "commits": 635,
+    "updated": "2026-12-28",
     "releases": 1
    },
    "url": "https://github.com/rtynbirf/cell-rs",
@@ -201,7 +201,7 @@
     "swarm"
    ],
    "created": "2026-11-04",
-   "pushed": "2026-12-27",
+   "pushed": "2026-12-28",
    "branch": "main",
    "archived": false,
    "school": "ПОЛЛОК · РОЙ",
@@ -209,9 +209,9 @@
    "stats": {
     "files": 167,
     "dirs": 31,
-    "commits": 1103,
-    "updated": "2026-12-27",
-    "releases": 30
+    "commits": 1121,
+    "updated": "2026-12-28",
+    "releases": 146
    },
    "url": "https://github.com/rtynbirf/cell-swarm",
    "preview": "https://cdn.jsdelivr.net/gh/rtynbirf/cell-swarm@main/.github/social-preview.png"
@@ -228,7 +228,7 @@
     "pid1"
    ],
    "created": "2026-09-30",
-   "pushed": "2026-12-27",
+   "pushed": "2026-12-28",
    "branch": "main",
    "archived": false,
    "school": "КАЛДЕР · МОБИЛЬ",
@@ -236,8 +236,8 @@
    "stats": {
     "files": 165,
     "dirs": 37,
-    "commits": 699,
-    "updated": "2026-12-27",
+    "commits": 724,
+    "updated": "2026-12-28",
     "releases": 4
    },
    "url": "https://github.com/rtynbirf/cell65-host",
@@ -254,7 +254,7 @@
     "tools"
    ],
    "created": "2026-11-16",
-   "pushed": "2026-12-27",
+   "pushed": "2026-12-28",
    "branch": "main",
    "archived": false,
    "school": "КУЗНЯ ПОЛИМАТ",
@@ -262,8 +262,8 @@
    "stats": {
     "files": 47,
     "dirs": 11,
-    "commits": 577,
-    "updated": "2026-12-27",
+    "commits": 604,
+    "updated": "2026-12-28",
     "releases": 1
    },
    "url": "https://github.com/rtynbirf/code",
@@ -279,7 +279,7 @@
     "self-hosted"
    ],
    "created": "2026-11-10",
-   "pushed": "2026-12-27",
+   "pushed": "2026-12-28",
    "branch": "main",
    "archived": false,
    "school": "КОММУТАТОР",
@@ -287,8 +287,8 @@
    "stats": {
     "files": 100,
     "dirs": 22,
-    "commits": 648,
-    "updated": "2026-12-27",
+    "commits": 664,
+    "updated": "2026-12-28",
     "releases": 2
    },
    "url": "https://github.com/rtynbirf/combain-v2",
@@ -306,7 +306,7 @@
     "python"
    ],
    "created": "2026-11-01",
-   "pushed": "2026-12-27",
+   "pushed": "2026-12-28",
    "branch": "main",
    "archived": false,
    "school": "КРУГЛЫЙ СТОЛ",
@@ -333,7 +333,7 @@
     "state-machine"
    ],
    "created": "2026-11-30",
-   "pushed": "2026-12-27",
+   "pushed": "2026-12-28",
    "branch": "main",
    "archived": false,
    "school": "ДОКТРИНА · DOCTRINE",
@@ -359,7 +359,7 @@
     "ssot"
    ],
    "created": "2026-11-19",
-   "pushed": "2026-12-27",
+   "pushed": "2026-12-28",
    "branch": "main",
    "archived": false,
    "school": "КУЗНЯ ПОЛИМАТ",
@@ -367,8 +367,8 @@
    "stats": {
     "files": 50,
     "dirs": 9,
-    "commits": 540,
-    "updated": "2026-12-27",
+    "commits": 563,
+    "updated": "2026-12-28",
     "releases": 1
    },
    "url": "https://github.com/rtynbirf/dogovor",
@@ -386,7 +386,7 @@
     "typescript"
    ],
    "created": "2026-11-10",
-   "pushed": "2026-12-27",
+   "pushed": "2026-12-28",
    "branch": "main",
    "archived": false,
    "school": "ШАГАЛ · ПОЛЁТ",
@@ -411,7 +411,7 @@
     "pid1"
    ],
    "created": "2026-11-10",
-   "pushed": "2026-12-27",
+   "pushed": "2026-12-28",
    "branch": "main",
    "archived": false,
    "school": "ЭНСО · КИСТЬ",
@@ -419,8 +419,8 @@
    "stats": {
     "files": 633,
     "dirs": 93,
-    "commits": 604,
-    "updated": "2026-12-27",
+    "commits": 620,
+    "updated": "2026-12-28",
     "releases": 1
    },
    "url": "https://github.com/rtynbirf/domovoy",
@@ -438,7 +438,7 @@
     "ritual"
    ],
    "created": "2026-11-10",
-   "pushed": "2026-12-27",
+   "pushed": "2026-12-28",
    "branch": "main",
    "archived": false,
    "school": "КЛИМТ · ЗОЛОТАЯ ФАЗА",
@@ -466,7 +466,7 @@
     "windows"
    ],
    "created": "2026-11-01",
-   "pushed": "2026-12-27",
+   "pushed": "2026-12-28",
    "branch": "main",
    "archived": false,
    "school": "ВЕРСТАК",
@@ -474,8 +474,8 @@
    "stats": {
     "files": 248,
     "dirs": 23,
-    "commits": 667,
-    "updated": "2026-12-27",
+    "commits": 687,
+    "updated": "2026-12-28",
     "releases": 21
    },
    "url": "https://github.com/rtynbirf/domovoy-tweaker",
@@ -496,7 +496,7 @@
     "zero-trust"
    ],
    "created": "2026-11-13",
-   "pushed": "2026-12-27",
+   "pushed": "2026-12-28",
    "branch": "main",
    "archived": false,
    "school": "КУЗНЯ ПОЛИМАТ",
@@ -504,8 +504,8 @@
    "stats": {
     "files": 59,
     "dirs": 10,
-    "commits": 244,
-    "updated": "2026-12-26",
+    "commits": 246,
+    "updated": "2026-12-28",
     "releases": 1
    },
    "url": "https://github.com/rtynbirf/door-zero",
@@ -524,7 +524,7 @@
     "svod"
    ],
    "created": "2026-11-07",
-   "pushed": "2026-12-27",
+   "pushed": "2026-12-28",
    "branch": "main",
    "archived": false,
    "school": "КУПОЛ БРУНЕЛЛЕСКИ",
@@ -532,8 +532,8 @@
    "stats": {
     "files": 161,
     "dirs": 15,
-    "commits": 645,
-    "updated": "2026-12-27",
+    "commits": 669,
+    "updated": "2026-12-28",
     "releases": 1
    },
    "url": "https://github.com/rtynbirf/edinyy-svod",
@@ -549,7 +549,7 @@
     "pid1"
    ],
    "created": "2026-11-10",
-   "pushed": "2026-12-27",
+   "pushed": "2026-12-28",
    "branch": "main",
    "archived": false,
    "school": "МИНАРД · ПОТОК",
@@ -557,8 +557,8 @@
    "stats": {
     "files": 352,
     "dirs": 32,
-    "commits": 601,
-    "updated": "2026-12-27",
+    "commits": 628,
+    "updated": "2026-12-28",
     "releases": 1
    },
    "url": "https://github.com/rtynbirf/ekonomika",
@@ -574,7 +574,7 @@
     "pid1"
    ],
    "created": "2026-11-10",
-   "pushed": "2026-12-27",
+   "pushed": "2026-12-28",
    "branch": "main",
    "archived": false,
    "school": "АР-ДЕКО",
@@ -582,8 +582,8 @@
    "stats": {
     "files": 353,
     "dirs": 65,
-    "commits": 616,
-    "updated": "2026-12-27",
+    "commits": 639,
+    "updated": "2026-12-28",
     "releases": 1
    },
    "url": "https://github.com/rtynbirf/ekspozicii",
@@ -600,7 +600,7 @@
     "python"
    ],
    "created": "2026-11-25",
-   "pushed": "2026-12-27",
+   "pushed": "2026-12-28",
    "branch": "main",
    "archived": false,
    "school": "КУЗНЯ ПОЛИМАТ",
@@ -627,7 +627,7 @@
     "static-host"
    ],
    "created": "2026-11-15",
-   "pushed": "2026-12-27",
+   "pushed": "2026-12-28",
    "branch": "main",
    "archived": false,
    "school": "КУЗНЯ ПОЛИМАТ",
@@ -635,8 +635,8 @@
    "stats": {
     "files": 45,
     "dirs": 8,
-    "commits": 237,
-    "updated": "2026-12-26",
+    "commits": 242,
+    "updated": "2026-12-28",
     "releases": 1
    },
    "url": "https://github.com/rtynbirf/fond-host",
@@ -659,7 +659,7 @@
     "tracker-blocker"
    ],
    "created": "2026-11-12",
-   "pushed": "2026-12-27",
+   "pushed": "2026-12-28",
    "branch": "main",
    "archived": false,
    "school": "ПРОЁМ СВЕТА",
@@ -667,8 +667,8 @@
    "stats": {
     "files": 75,
     "dirs": 15,
-    "commits": 604,
-    "updated": "2026-12-27",
+    "commits": 623,
+    "updated": "2026-12-28",
     "releases": 2
    },
    "url": "https://github.com/rtynbirf/free-man",
@@ -691,7 +691,7 @@
     "witness"
    ],
    "created": "2026-11-28",
-   "pushed": "2026-12-27",
+   "pushed": "2026-12-28",
    "branch": "main",
    "archived": false,
    "school": "КУЗНЯ · FORGE",
@@ -717,7 +717,7 @@
     "pid1"
    ],
    "created": "2026-11-10",
-   "pushed": "2026-12-27",
+   "pushed": "2026-12-28",
    "branch": "main",
    "archived": false,
    "school": "ПЕРВОПЕЧАТНИК",
@@ -725,8 +725,8 @@
    "stats": {
     "files": 249,
     "dirs": 30,
-    "commits": 599,
-    "updated": "2026-12-27",
+    "commits": 620,
+    "updated": "2026-12-28",
     "releases": 1
    },
    "url": "https://github.com/rtynbirf/github-doctrine",
@@ -745,7 +745,7 @@
     "runbook"
    ],
    "created": "2026-10-31",
-   "pushed": "2026-12-27",
+   "pushed": "2026-12-28",
    "branch": "main",
    "archived": false,
    "school": "ЧЕРТЁЖ-РУНБУК",
@@ -774,7 +774,7 @@
     "typed-relations"
    ],
    "created": "2026-11-20",
-   "pushed": "2026-12-27",
+   "pushed": "2026-12-28",
    "branch": "main",
    "archived": false,
    "school": "КУЗНЯ ПОЛИМАТ",
@@ -782,8 +782,8 @@
    "stats": {
     "files": 59,
     "dirs": 12,
-    "commits": 531,
-    "updated": "2026-12-27",
+    "commits": 557,
+    "updated": "2026-12-28",
     "releases": 2
    },
    "url": "https://github.com/rtynbirf/global-practice-atlas",
@@ -802,7 +802,7 @@
     "video-platforms"
    ],
    "created": "2026-10-25",
-   "pushed": "2026-12-27",
+   "pushed": "2026-12-28",
    "branch": "main",
    "archived": false,
    "school": "КАРТА ЭФИРА",
@@ -829,7 +829,7 @@
     "winpe"
    ],
    "created": "2026-10-20",
-   "pushed": "2026-12-27",
+   "pushed": "2026-12-28",
    "branch": "main",
    "archived": false,
    "school": "ФЕНИКС АР-НУВО",
@@ -837,8 +837,8 @@
    "stats": {
     "files": 226,
     "dirs": 26,
-    "commits": 908,
-    "updated": "2026-12-27",
+    "commits": 929,
+    "updated": "2026-12-28",
     "releases": 14
    },
    "url": "https://github.com/rtynbirf/H-PE11-PHOENIX",
@@ -857,7 +857,7 @@
     "sharding"
    ],
    "created": "2026-11-13",
-   "pushed": "2026-12-27",
+   "pushed": "2026-12-28",
    "branch": "main",
    "archived": false,
    "school": "КУЗНЯ ПОЛИМАТ",
@@ -865,8 +865,8 @@
    "stats": {
     "files": 65,
     "dirs": 9,
-    "commits": 654,
-    "updated": "2026-12-27",
+    "commits": 674,
+    "updated": "2026-12-28",
     "releases": 3
    },
    "url": "https://github.com/rtynbirf/hologram",
@@ -883,7 +883,7 @@
     "ssot"
    ],
    "created": "2026-11-11",
-   "pushed": "2026-12-27",
+   "pushed": "2026-12-28",
    "branch": "main",
    "archived": false,
    "school": "ШВЕЙЦАРСКАЯ ШКОЛА",
@@ -891,8 +891,8 @@
    "stats": {
     "files": 83,
     "dirs": 18,
-    "commits": 1524,
-    "updated": "2026-12-27",
+    "commits": 1586,
+    "updated": "2026-12-28",
     "releases": 2
    },
    "url": "https://github.com/rtynbirf/index",
@@ -909,7 +909,7 @@
     "state-machine"
    ],
    "created": "2026-11-20",
-   "pushed": "2026-12-27",
+   "pushed": "2026-12-28",
    "branch": "main",
    "archived": false,
    "school": "КУЗНЯ ПОЛИМАТ",
@@ -917,8 +917,8 @@
    "stats": {
     "files": 311,
     "dirs": 16,
-    "commits": 744,
-    "updated": "2026-12-27",
+    "commits": 762,
+    "updated": "2026-12-28",
     "releases": 1
    },
    "url": "https://github.com/rtynbirf/inv-automat",
@@ -941,7 +941,7 @@
     "stdlib-only"
    ],
    "created": "2026-11-17",
-   "pushed": "2026-12-27",
+   "pushed": "2026-12-28",
    "branch": "main",
    "archived": false,
    "school": "КУЗНЯ ПОЛИМАТ",
@@ -949,8 +949,8 @@
    "stats": {
     "files": 1184,
     "dirs": 31,
-    "commits": 600,
-    "updated": "2026-12-27",
+    "commits": 618,
+    "updated": "2026-12-28",
     "releases": 1
    },
    "url": "https://github.com/rtynbirf/invariant-manifest",
@@ -968,7 +968,7 @@
     "webaudio"
    ],
    "created": "2026-10-28",
-   "pushed": "2026-12-27",
+   "pushed": "2026-12-28",
    "branch": "main",
    "archived": false,
    "school": "СЦЕНА СОФИТОВ",
@@ -976,8 +976,8 @@
    "stats": {
     "files": 96,
     "dirs": 21,
-    "commits": 601,
-    "updated": "2026-12-27",
+    "commits": 620,
+    "updated": "2026-12-28",
     "releases": 1
    },
    "url": "https://github.com/rtynbirf/karaoke-dream",
@@ -995,12 +995,18 @@
     "ssot"
    ],
    "created": "2026-11-16",
-   "pushed": "2026-12-27",
+   "pushed": "2026-12-28",
    "branch": "main",
    "archived": false,
    "school": "КУЗНЯ ПОЛИМАТ",
    "wave": "r21b-СМЫСЛ + r22-ОДЕВКА (превью + платье)",
-   "stats": null,
+   "stats": {
+    "files": 91,
+    "dirs": 24,
+    "commits": 521,
+    "updated": "2026-12-28",
+    "releases": 2
+   },
    "url": "https://github.com/rtynbirf/karta",
    "preview": "https://cdn.jsdelivr.net/gh/rtynbirf/karta@main/.github/social-preview.png"
   },
@@ -1015,7 +1021,7 @@
     "reference"
    ],
    "created": "2026-11-16",
-   "pushed": "2026-12-27",
+   "pushed": "2026-12-28",
    "branch": "main",
    "archived": false,
    "school": "КУЗНЯ ПОЛИМАТ",
@@ -1023,8 +1029,8 @@
    "stats": {
     "files": 58,
     "dirs": 14,
-    "commits": 591,
-    "updated": "2026-12-27",
+    "commits": 618,
+    "updated": "2026-12-28",
     "releases": 1
    },
    "url": "https://github.com/rtynbirf/kb",
@@ -1042,7 +1048,7 @@
     "state-machine"
    ],
    "created": "2026-11-10",
-   "pushed": "2026-12-27",
+   "pushed": "2026-12-28",
    "branch": "main",
    "archived": false,
    "school": "ТЁРНЕР · ВИХРЬ",
@@ -1050,8 +1056,8 @@
    "stats": {
     "files": 98,
     "dirs": 18,
-    "commits": 804,
-    "updated": "2026-12-27",
+    "commits": 829,
+    "updated": "2026-12-28",
     "releases": 1
    },
    "url": "https://github.com/rtynbirf/khozyain",
@@ -1069,7 +1075,7 @@
     "typography"
    ],
    "created": "2026-11-06",
-   "pushed": "2026-12-27",
+   "pushed": "2026-12-28",
    "branch": "main",
    "archived": false,
    "school": "ВАВИЛОН · СТРОКИ",
@@ -1095,7 +1101,7 @@
     "pid1"
    ],
    "created": "2026-11-10",
-   "pushed": "2026-12-27",
+   "pushed": "2026-12-28",
    "branch": "main",
    "archived": false,
    "school": "AGNES MARTIN",
@@ -1103,8 +1109,8 @@
    "stats": {
     "files": 572,
     "dirs": 46,
-    "commits": 608,
-    "updated": "2026-12-27",
+    "commits": 627,
+    "updated": "2026-12-28",
     "releases": 1
    },
    "url": "https://github.com/rtynbirf/lean-canon",
@@ -1122,7 +1128,7 @@
     "pid1"
    ],
    "created": "2026-11-30",
-   "pushed": "2026-12-27",
+   "pushed": "2026-12-28",
    "branch": "main",
    "archived": false,
    "school": "ДОКТРИНА · DOCTRINE",
@@ -1154,7 +1160,7 @@
     "sha256"
    ],
    "created": "2026-11-16",
-   "pushed": "2026-12-26",
+   "pushed": "2026-12-28",
    "branch": "main",
    "archived": false,
    "school": "КУЗНЯ ПОЛИМАТ",
@@ -1162,8 +1168,8 @@
    "stats": {
     "files": 80,
     "dirs": 16,
-    "commits": 242,
-    "updated": "2026-12-25",
+    "commits": 244,
+    "updated": "2026-12-27",
     "releases": 1
    },
    "url": "https://github.com/rtynbirf/lex-naturae",
@@ -1180,7 +1186,7 @@
     "testing"
    ],
    "created": "2026-11-18",
-   "pushed": "2026-12-27",
+   "pushed": "2026-12-28",
    "branch": "main",
    "archived": false,
    "school": "КУЗНЯ ПОЛИМАТ",
@@ -1188,8 +1194,8 @@
    "stats": {
     "files": 50,
     "dirs": 9,
-    "commits": 539,
-    "updated": "2026-12-27",
+    "commits": 562,
+    "updated": "2026-12-28",
     "releases": 8
    },
    "url": "https://github.com/rtynbirf/lfs-core",
@@ -1206,7 +1212,7 @@
     "python"
    ],
    "created": "2026-11-10",
-   "pushed": "2026-12-27",
+   "pushed": "2026-12-28",
    "branch": "main",
    "archived": false,
    "school": "СИНТАКС-ДРЕВО",
@@ -1234,7 +1240,7 @@
     "python"
    ],
    "created": "2026-11-07",
-   "pushed": "2026-12-27",
+   "pushed": "2026-12-28",
    "branch": "main",
    "archived": false,
    "school": "ЛИНОТИП",
@@ -1264,7 +1270,7 @@
     "snapshot"
    ],
    "created": "2026-11-25",
-   "pushed": "2026-12-27",
+   "pushed": "2026-12-28",
    "branch": "main",
    "archived": false,
    "school": "КУЗНЯ ПОЛИМАТ",
@@ -1272,8 +1278,8 @@
    "stats": {
     "files": 38,
     "dirs": 8,
-    "commits": 656,
-    "updated": "2026-12-27",
+    "commits": 691,
+    "updated": "2026-12-28",
     "releases": 1
    },
    "url": "https://github.com/rtynbirf/meta",
@@ -1296,7 +1302,7 @@
     "snapshot"
    ],
    "created": "2026-11-22",
-   "pushed": "2026-12-27",
+   "pushed": "2026-12-28",
    "branch": "main",
    "archived": false,
    "school": "КУЗНЯ ПОЛИМАТ",
@@ -1304,8 +1310,8 @@
    "stats": {
     "files": 36,
     "dirs": 7,
-    "commits": 445,
-    "updated": "2026-12-27",
+    "commits": 468,
+    "updated": "2026-12-28",
     "releases": 1
    },
    "url": "https://github.com/rtynbirf/meta-layer-kit",
@@ -1323,7 +1329,7 @@
     "vault"
    ],
    "created": "2026-12-01",
-   "pushed": "2026-12-27",
+   "pushed": "2026-12-28",
    "branch": "main",
    "archived": false,
    "school": "МУЗЕЙ · MUSEUM",
@@ -1352,7 +1358,7 @@
     "witness"
    ],
    "created": "2026-11-27",
-   "pushed": "2026-12-27",
+   "pushed": "2026-12-28",
    "branch": "main",
    "archived": false,
    "school": "КУЗНЯ ПОЛИМАТ",
@@ -1360,8 +1366,8 @@
    "stats": {
     "files": 49,
     "dirs": 11,
-    "commits": 484,
-    "updated": "2026-12-27",
+    "commits": 508,
+    "updated": "2026-12-28",
     "releases": 21
    },
    "url": "https://github.com/rtynbirf/nemoy-svidetel",
@@ -1377,7 +1383,7 @@
     "privacy"
    ],
    "created": "2026-11-04",
-   "pushed": "2026-12-27",
+   "pushed": "2026-12-28",
    "branch": "main",
    "archived": false,
    "school": "МАГРИТТ · АРКАДА",
@@ -1385,8 +1391,8 @@
    "stats": {
     "files": 95,
     "dirs": 13,
-    "commits": 638,
-    "updated": "2026-12-27",
+    "commits": 660,
+    "updated": "2026-12-28",
     "releases": 1
    },
    "url": "https://github.com/rtynbirf/neutral-browser",
@@ -1404,7 +1410,7 @@
     "worlds"
    ],
    "created": "2026-11-25",
-   "pushed": "2026-12-27",
+   "pushed": "2026-12-28",
    "branch": "main",
    "archived": false,
    "school": "КУЗНЯ ПОЛИМАТ",
@@ -1432,7 +1438,7 @@
     "singularity"
    ],
    "created": "2026-10-28",
-   "pushed": "2026-12-27",
+   "pushed": "2026-12-28",
    "branch": "main",
    "archived": false,
    "school": "МАЛЕВИЧ · БЕЛОЕ",
@@ -1459,7 +1465,7 @@
     "windows"
    ],
    "created": "2026-10-28",
-   "pushed": "2026-12-27",
+   "pushed": "2026-12-28",
    "branch": "main",
    "archived": false,
    "school": "КУЗНЯ",
@@ -1488,7 +1494,7 @@
     "vanilla-js"
    ],
    "created": "2026-12-02",
-   "pushed": "2026-12-27",
+   "pushed": "2026-12-28",
    "branch": "main",
    "archived": false,
    "school": "АТЛАС · ATLAS",
@@ -1513,7 +1519,7 @@
     "python"
    ],
    "created": "2026-12-20",
-   "pushed": "2026-12-27",
+   "pushed": "2026-12-28",
    "branch": "main",
    "archived": false,
    "school": "КУЗНЯ ПОЛИМАТ",
@@ -1534,7 +1540,7 @@
     "python"
    ],
    "created": "2026-11-07",
-   "pushed": "2026-12-27",
+   "pushed": "2026-12-28",
    "branch": "main",
    "archived": false,
    "school": "КЛЕЕ · ЛИНИЯ",
@@ -1561,7 +1567,7 @@
     "verification"
    ],
    "created": "2026-11-04",
-   "pushed": "2026-12-27",
+   "pushed": "2026-12-28",
    "branch": "main",
    "archived": false,
    "school": "БРУТАЛ · 174",
@@ -1593,7 +1599,7 @@
     "russian"
    ],
    "created": "2026-11-10",
-   "pushed": "2026-12-27",
+   "pushed": "2026-12-28",
    "branch": "main",
    "archived": false,
    "school": "УЛЕЙ",
@@ -1601,8 +1607,8 @@
    "stats": {
     "files": 64,
     "dirs": 12,
-    "commits": 760,
-    "updated": "2026-12-27",
+    "commits": 786,
+    "updated": "2026-12-28",
     "releases": 1
    },
    "url": "https://github.com/rtynbirf/polymat-hive",
@@ -1620,7 +1626,7 @@
     "polymath"
    ],
    "created": "2026-11-10",
-   "pushed": "2026-12-27",
+   "pushed": "2026-12-28",
    "branch": "main",
    "archived": false,
    "school": "ПОРТОЛАН · КАРТА",
@@ -1645,7 +1651,7 @@
     "polymath"
    ],
    "created": "2026-11-10",
-   "pushed": "2026-12-27",
+   "pushed": "2026-12-28",
    "branch": "main",
    "archived": false,
    "school": "КАНОН ПРОПОРЦИЙ",
@@ -1670,7 +1676,7 @@
     "polymath"
    ],
    "created": "2026-11-04",
-   "pushed": "2026-12-27",
+   "pushed": "2026-12-28",
    "branch": "main",
    "archived": false,
    "school": "CELESTIAL CHART",
@@ -1695,7 +1701,7 @@
     "polymat"
    ],
    "created": "2026-11-10",
-   "pushed": "2026-12-27",
+   "pushed": "2026-12-28",
    "branch": "main",
    "archived": false,
    "school": "ВИТРУВИЙ · ЧЕРТЁЖ",
@@ -1703,8 +1709,8 @@
    "stats": {
     "files": 49,
     "dirs": 10,
-    "commits": 585,
-    "updated": "2026-12-27",
+    "commits": 605,
+    "updated": "2026-12-28",
     "releases": 1
    },
    "url": "https://github.com/rtynbirf/polymath-core",
@@ -1723,7 +1729,7 @@
     "python"
    ],
    "created": "2026-11-07",
-   "pushed": "2026-12-27",
+   "pushed": "2026-12-28",
    "branch": "main",
    "archived": false,
    "school": "ЛОЗА ГЕНАРАЦИЙ",
@@ -1748,7 +1754,7 @@
     "python"
    ],
    "created": "2026-11-10",
-   "pushed": "2026-12-27",
+   "pushed": "2026-12-28",
    "branch": "main",
    "archived": false,
    "school": "ЛИСИЦКИЙ · КЛИН",
@@ -1777,7 +1783,7 @@
     "sovereignty"
    ],
    "created": "2026-10-16",
-   "pushed": "2026-12-27",
+   "pushed": "2026-12-28",
    "branch": "main",
    "archived": false,
    "school": "МАШИННАЯ МАНДАЛА",
@@ -1785,8 +1791,8 @@
    "stats": {
     "files": 496,
     "dirs": 88,
-    "commits": 878,
-    "updated": "2026-12-27",
+    "commits": 896,
+    "updated": "2026-12-28",
     "releases": 46
    },
    "url": "https://github.com/rtynbirf/polymath-os",
@@ -1804,7 +1810,7 @@
     "theorem-proving"
    ],
    "created": "2026-11-09",
-   "pushed": "2026-12-27",
+   "pushed": "2026-12-28",
    "branch": "main",
    "archived": false,
    "school": "ВАЗАРЕРИ · ТУННЕЛЬ",
@@ -1829,7 +1835,7 @@
     "polymath"
    ],
    "created": "2026-11-05",
-   "pushed": "2026-12-27",
+   "pushed": "2026-12-28",
    "branch": "main",
    "archived": false,
    "school": "ДЮРЕР · ВИТРИНА",
@@ -1847,9 +1853,11 @@
   {
    "name": "protochelovek",
    "desc": "Проточеловек — корпус, синтез, аудит",
-   "topics": [],
+   "topics": [
+    "pid1"
+   ],
    "created": "2026-12-27",
-   "pushed": "2026-12-27",
+   "pushed": "2026-12-28",
    "branch": "main",
    "archived": false,
    "school": "КУЗНЯ ПОЛИМАТ",
@@ -1869,7 +1877,7 @@
     "python"
    ],
    "created": "2026-11-04",
-   "pushed": "2026-12-27",
+   "pushed": "2026-12-28",
    "branch": "main",
    "archived": false,
    "school": "КРАСНАЯ НИТЬ",
@@ -1895,7 +1903,7 @@
     "vault"
    ],
    "created": "2026-11-07",
-   "pushed": "2026-12-27",
+   "pushed": "2026-12-28",
    "branch": "main",
    "archived": false,
    "school": "ПИРАНЕЗИ · СВОДЫ",
@@ -1903,8 +1911,8 @@
    "stats": {
     "files": 74,
     "dirs": 13,
-    "commits": 647,
-    "updated": "2026-12-27",
+    "commits": 668,
+    "updated": "2026-12-28",
     "releases": 13
    },
    "url": "https://github.com/rtynbirf/release-vault",
@@ -1921,7 +1929,7 @@
     "typed-relations"
    ],
    "created": "2026-11-20",
-   "pushed": "2026-12-27",
+   "pushed": "2026-12-28",
    "branch": "main",
    "archived": false,
    "school": "КУЗНЯ ПОЛИМАТ",
@@ -1929,8 +1937,8 @@
    "stats": {
     "files": 58,
     "dirs": 9,
-    "commits": 497,
-    "updated": "2026-12-27",
+    "commits": 514,
+    "updated": "2026-12-28",
     "releases": 1
    },
    "url": "https://github.com/rtynbirf/relomat",
@@ -1948,7 +1956,7 @@
     "rent"
    ],
    "created": "2026-11-04",
-   "pushed": "2026-12-27",
+   "pushed": "2026-12-28",
    "branch": "main",
    "archived": false,
    "school": "ДА ВИНЧИ · МЕХАНИЗМ",
@@ -1976,7 +1984,7 @@
     "python"
    ],
    "created": "2026-10-31",
-   "pushed": "2026-12-27",
+   "pushed": "2026-12-28",
    "branch": "main",
    "archived": false,
    "school": "СТЕЛА ЗАКОНА",
@@ -1984,8 +1992,8 @@
    "stats": {
     "files": 145,
     "dirs": 13,
-    "commits": 952,
-    "updated": "2026-12-27",
+    "commits": 975,
+    "updated": "2026-12-28",
     "releases": 1
    },
    "url": "https://github.com/rtynbirf/repo-doctrine",
@@ -2002,7 +2010,7 @@
     "template"
    ],
    "created": "2026-11-18",
-   "pushed": "2026-12-27",
+   "pushed": "2026-12-28",
    "branch": "main",
    "archived": false,
    "school": "КУЗНЯ ПОЛИМАТ",
@@ -2010,8 +2018,8 @@
    "stats": {
     "files": 42,
     "dirs": 8,
-    "commits": 329,
-    "updated": "2026-12-26",
+    "commits": 353,
+    "updated": "2026-12-27",
     "releases": 1
    },
    "url": "https://github.com/rtynbirf/repo-seed",
@@ -2028,16 +2036,16 @@
     "revo"
    ],
    "created": "2026-11-08",
-   "pushed": "2026-12-27",
+   "pushed": "2026-12-28",
    "branch": "main",
    "archived": false,
    "school": "БАУХАУС · АЛЬБЕРС",
    "wave": "r21b-СМЫСЛ + r22-ОДЕВКА (превью + платье)",
    "stats": {
-    "files": 458,
-    "dirs": 65,
-    "commits": 668,
-    "updated": "2026-12-27",
+    "files": 467,
+    "dirs": 66,
+    "commits": 689,
+    "updated": "2026-12-28",
     "releases": 1
    },
    "url": "https://github.com/rtynbirf/revo",
@@ -2058,7 +2066,7 @@
     "swarm"
    ],
    "created": "2026-11-07",
-   "pushed": "2026-12-27",
+   "pushed": "2026-12-28",
    "branch": "main",
    "archived": false,
    "school": "ФРИДРИХ · ПУТНИК",
@@ -2066,8 +2074,8 @@
    "stats": {
     "files": 221,
     "dirs": 25,
-    "commits": 1779,
-    "updated": "2026-12-27",
+    "commits": 1863,
+    "updated": "2026-12-28",
     "releases": 1
    },
    "url": "https://github.com/rtynbirf/rtynbirf",
@@ -2083,7 +2091,7 @@
     "player"
    ],
    "created": "2026-10-24",
-   "pushed": "2026-12-27",
+   "pushed": "2026-12-28",
    "branch": "main",
    "archived": false,
    "school": "ХОКУСАЙ · ВОЛНА",
@@ -2091,8 +2099,8 @@
    "stats": {
     "files": 88,
     "dirs": 15,
-    "commits": 683,
-    "updated": "2026-12-27",
+    "commits": 710,
+    "updated": "2026-12-28",
     "releases": 1
    },
    "url": "https://github.com/rtynbirf/rtynbirf.github.io",
@@ -2114,7 +2122,7 @@
     "webtorrent"
    ],
    "created": "2026-11-07",
-   "pushed": "2026-12-27",
+   "pushed": "2026-12-28",
    "branch": "main",
    "archived": false,
    "school": "САРКОФАГ · УДЖАТ",
@@ -2141,7 +2149,7 @@
     "swarm"
    ],
    "created": "2026-11-06",
-   "pushed": "2026-12-27",
+   "pushed": "2026-12-28",
    "branch": "main",
    "archived": false,
    "school": "ОСЦИЛЛОГРАФ",
@@ -2149,8 +2157,8 @@
    "stats": {
     "files": 92,
     "dirs": 14,
-    "commits": 614,
-    "updated": "2026-12-27",
+    "commits": 629,
+    "updated": "2026-12-28",
     "releases": 1
    },
    "url": "https://github.com/rtynbirf/runtime-protocol",
@@ -2166,7 +2174,7 @@
     "ruvson"
    ],
    "created": "2026-11-10",
-   "pushed": "2026-12-27",
+   "pushed": "2026-12-28",
    "branch": "main",
    "archived": false,
    "school": "ВАН ГОГ · ВИХРЬ",
@@ -2174,8 +2182,8 @@
    "stats": {
     "files": 1215,
     "dirs": 134,
-    "commits": 596,
-    "updated": "2026-12-27",
+    "commits": 617,
+    "updated": "2026-12-28",
     "releases": 1
    },
    "url": "https://github.com/rtynbirf/ruvson",
@@ -2193,7 +2201,7 @@
     "songwriting"
    ],
    "created": "2026-10-27",
-   "pushed": "2026-12-27",
+   "pushed": "2026-12-28",
    "branch": "main",
    "archived": false,
    "school": "АРАБЕСКА СТРОК",
@@ -2201,8 +2209,8 @@
    "stats": {
     "files": 694,
     "dirs": 42,
-    "commits": 656,
-    "updated": "2026-12-27",
+    "commits": 673,
+    "updated": "2026-12-28",
     "releases": 3
    },
    "url": "https://github.com/rtynbirf/ruvson-lyrics",
@@ -2220,7 +2228,7 @@
     "songwriting"
    ],
    "created": "2026-10-28",
-   "pushed": "2026-12-27",
+   "pushed": "2026-12-28",
    "branch": "main",
    "archived": false,
    "school": "НОТЫ-ЛЕНТЫ",
@@ -2246,7 +2254,7 @@
     "ruvson"
    ],
    "created": "2026-10-01",
-   "pushed": "2026-12-27",
+   "pushed": "2026-12-28",
    "branch": "main",
    "archived": false,
    "school": "КАНДИНСКИЙ · КОМПОЗИЦИЯ",
@@ -2280,7 +2288,7 @@
     "singulyar"
    ],
    "created": "2026-11-15",
-   "pushed": "2026-12-26",
+   "pushed": "2026-12-27",
    "branch": "main",
    "archived": false,
    "school": "КУЗНЯ ПОЛИМАТ",
@@ -2288,8 +2296,8 @@
    "stats": {
     "files": 154,
     "dirs": 26,
-    "commits": 180,
-    "updated": "2026-12-25",
+    "commits": 181,
+    "updated": "2026-12-26",
     "releases": 1
    },
    "url": "https://github.com/rtynbirf/singulyar-a0-audit",
@@ -2308,7 +2316,7 @@
     "qwen"
    ],
    "created": "2026-10-02",
-   "pushed": "2026-12-27",
+   "pushed": "2026-12-28",
    "branch": "main",
    "archived": false,
    "school": "ПРОФИЛЬ-СОЗВЕЗДИЕ",
@@ -2335,7 +2343,7 @@
     "shield"
    ],
    "created": "2026-12-01",
-   "pushed": "2026-12-27",
+   "pushed": "2026-12-28",
    "branch": "main",
    "archived": false,
    "school": "КУЗНЯ · FORGE",
@@ -2361,7 +2369,7 @@
     "task-scheduling"
    ],
    "created": "2026-11-04",
-   "pushed": "2026-12-27",
+   "pushed": "2026-12-28",
    "branch": "main",
    "archived": false,
    "school": "ДРЕВО ЗАДАЧ",
@@ -2386,7 +2394,7 @@
     "uace"
    ],
    "created": "2026-11-10",
-   "pushed": "2026-12-27",
+   "pushed": "2026-12-28",
    "branch": "main",
    "archived": false,
    "school": "МОНДРИАН · БУГИ",
@@ -2394,8 +2402,8 @@
    "stats": {
     "files": 412,
     "dirs": 71,
-    "commits": 593,
-    "updated": "2026-12-27",
+    "commits": 610,
+    "updated": "2026-12-28",
     "releases": 1
    },
    "url": "https://github.com/rtynbirf/uace",
@@ -2415,7 +2423,7 @@
     "userscript"
    ],
    "created": "2026-11-04",
-   "pushed": "2026-12-27",
+   "pushed": "2026-12-28",
    "branch": "main",
    "archived": false,
    "school": "ПЕРФОКАРТА",
@@ -2444,7 +2452,7 @@
     "userscript"
    ],
    "created": "2026-11-10",
-   "pushed": "2026-12-27",
+   "pushed": "2026-12-28",
    "branch": "main",
    "archived": false,
    "school": "ТАТЛИН · БАШНЯ",
@@ -2472,7 +2480,7 @@
     "python"
    ],
    "created": "2026-11-06",
-   "pushed": "2026-12-27",
+   "pushed": "2026-12-28",
    "branch": "main",
    "archived": false,
    "school": "РУКА ЛЕОНАРДО",
@@ -2480,8 +2488,8 @@
    "stats": {
     "files": 58,
     "dirs": 7,
-    "commits": 296,
-    "updated": "2026-12-27",
+    "commits": 311,
+    "updated": "2026-12-28",
     "releases": 3
    },
    "url": "https://github.com/rtynbirf/universal-agent",
@@ -2501,7 +2509,7 @@
     "voice-cloning"
    ],
    "created": "2026-10-26",
-   "pushed": "2026-12-27",
+   "pushed": "2026-12-28",
    "branch": "main",
    "archived": false,
    "school": "АРФА ГОЛОСОВ",
@@ -2509,8 +2517,8 @@
    "stats": {
     "files": 203,
     "dirs": 28,
-    "commits": 650,
-    "updated": "2026-12-27",
+    "commits": 674,
+    "updated": "2026-12-28",
     "releases": 8
    },
    "url": "https://github.com/rtynbirf/voice-atlas-llm",
@@ -2528,7 +2536,7 @@
     "web-history"
    ],
    "created": "2026-11-06",
-   "pushed": "2026-12-27",
+   "pushed": "2026-12-28",
    "branch": "main",
    "archived": false,
    "school": "РЕКА ВЕБА",
@@ -2555,7 +2563,7 @@
     "windows"
    ],
    "created": "2026-10-30",
-   "pushed": "2026-12-27",
+   "pushed": "2026-12-28",
    "branch": "main",
    "archived": false,
    "school": "АРКАДА ЭПОХ",
@@ -2571,6 +2579,31 @@
    "preview": "https://cdn.jsdelivr.net/gh/rtynbirf/windows-chronicle@main/.github/social-preview.png"
   },
   {
+   "name": "witness-protocol",
+   "desc": "ПРОТОКОЛ СВИДЕТЕЛЬСТВА: claim → evidence {run_id, sha, http, sha256, такт} — открытый стандарт машинной приёмки роя. Спека v0.1 (witness/1) + JSON Schema + stdlib-верификатор. Честный красный лучше зелёной лжи.",
+   "topics": [
+    "acceptance",
+    "agent-system",
+    "evidence",
+    "integrity",
+    "json-schema",
+    "protocol",
+    "provenance",
+    "stdlib",
+    "verification",
+    "witness"
+   ],
+   "created": "2026-12-28",
+   "pushed": "2026-12-28",
+   "branch": "main",
+   "archived": false,
+   "school": "КУЗНЯ ПОЛИМАТ",
+   "wave": "r37-ФЕНИКС (живой атлас Универсума)",
+   "stats": null,
+   "url": "https://github.com/rtynbirf/witness-protocol",
+   "preview": "https://cdn.jsdelivr.net/gh/rtynbirf/witness-protocol@main/.github/social-preview.png"
+  },
+  {
    "name": "yazyk-skvoz-epohi",
    "desc": "Язык сквозь эпохи · Дом-Автомат v21 — семиэпохальное эссе, построенное как детерминированный конечный автомат (DFA). Seven epochs × seven cyrillic fonts × three story layers, shipped as a finite automaton.",
    "topics": [
@@ -2583,7 +2616,7 @@
     "typography"
    ],
    "created": "2026-11-10",
-   "pushed": "2026-12-27",
+   "pushed": "2026-12-28",
    "branch": "main",
    "archived": false,
    "school": "КОЛОННА ПИСЬМЕН",
@@ -2626,7 +2659,7 @@
    "kind": "mention",
    "weight": 12,
    "evidence": {
-    "quote": "репо | кластер | коммитов | размер | назначение (описание API) | |---|---|---|---|---| | [rtynbirf](rtynbirf) | АККАУНТ-ОБОЛОЧКА | 1727 | 40856 KB | ЧЕЛОВЕК=АККАУНТ=PID1 · ПОЛИМАТ=МУЛЬТИАГ",
+    "quote": "репо | кластер | коммитов | размер | назначение (описание API) | |---|---|---|---|---| | [rtynbirf](rtynbirf) | АККАУНТ-ОБОЛОЧКА | 1783 | 40884 KB | ЧЕЛОВЕК=АККАУНТ=PID1 · ПОЛИМАТ=МУЛЬТИАГ",
     "occurrences": 12
    }
   },
@@ -2636,7 +2669,7 @@
    "kind": "mention",
    "weight": 12,
    "evidence": {
-    "quote": "s-сверка → append-only ledger → Pages-отчёт. клетка генома роя; свидетель — не автор | | [singulyar](singulyar) | SINGULYAR | 698 | 1031960 KB | СИНГУЛЯР — пространство человеческих возможн",
+    "quote": "мультиагента-архитектора. Архитектура, журнал операций, пломбы, stdlib-инструменты. | | [singulyar](singulyar) | SINGULYAR | 720 | 1035266 KB | СИНГУЛЯР — пространство человеческих возможн",
     "occurrences": 12
    }
   },
@@ -2676,7 +2709,7 @@
    "kind": "mention",
    "weight": 10,
    "evidence": {
-    "quote": "триггеры, ноль открытых состояний и ноль уведомлений. Слой 3 дома поверх repo-doctrine и domovoy-ritual | | [polymat-hive](polymat-hive) | ПОЛИМАТ-УЛЕЙ | 727 | 2827 KB | 🐝 Живой репозито",
+    "quote": "триггеры, ноль открытых состояний и ноль уведомлений. Слой 3 дома поверх repo-doctrine и domovoy-ritual | | [polymat-hive](polymat-hive) | ПОЛИМАТ-УЛЕЙ | 764 | 2751 KB | 🐝 Живой репозито",
     "occurrences": 10
    }
   },
@@ -2716,7 +2749,7 @@
    "kind": "mention",
    "weight": 9,
    "evidence": {
-    "quote": "| ЯДРО·ДЕКЛАРАЦИИ | 624 | 4442 KB | agryp — неспящий супервизор агентов уровня PID 1 | | [ruvson-lyrics](ruvson-lyrics) | РЕВО·ЭКСПОЗИЦИИ | 621 | 7278 KB | RUVSON — фонд 71: 68 чистовико",
+    "quote": "ВАН | 657 | 2963 KB | МЕТА-КАРТА вселенной из публичного API. Подделка = красный CI. | | [ruvson-lyrics](ruvson-lyrics) | РЕВО·ЭКСПОЗИЦИИ | 657 | 7090 KB | RUVSON — фонд 71: 68 чистовико",
     "occurrences": 9
    }
   },
@@ -2726,7 +2759,7 @@
    "kind": "mention",
    "weight": 9,
    "evidence": {
-    "quote": "НИГА ДОКТРИНЫ | | [ruvson](ruvson) | РЕВО·ЭКСПОЗИЦИИ | 562 | 21074 KB | КНИГА RUVSON | | [uace](uace) | ПОЛИМАТ-УЛЕЙ | 559 | 8191 KB | КНИГА UACE | | [factum](factum) | НЕРАЗДЕКОДИРОВА",
+    "quote": "РОВАН | 594 | 3750 KB | Знания дома: канон-тексты, гайды, досье — место по канону §4 | | [uace](uace) | ПОЛИМАТ-УЛЕЙ | 594 | 8324 KB | КНИГА UACE | | [polymath-core](polymath-core) | П",
     "occurrences": 9
    }
   },
@@ -2796,7 +2829,7 @@
    "kind": "mention",
    "weight": 7,
    "evidence": {
-    "quote": "·ЭКСПОЗИЦИИ | 612 | 7096 KB | release-vault — Шифрованное хранилище релизных ассетов | | [meta](meta) | НЕРАЗДЕКОДИРОВАН | 607 | 2275 KB | МЕТА-КАРТА вселенной из публичного API. Подде",
+    "quote": "| ЯДРО·ДЕКЛАРАЦИИ | 659 | 4573 KB | agryp — неспящий супервизор агентов уровня PID 1 | | [meta](meta) | НЕРАЗДЕКОДИРОВАН | 657 | 2963 KB | МЕТА-КАРТА вселенной из публичного API. Подде",
     "occurrences": 7
    }
   },
@@ -2816,7 +2849,7 @@
    "kind": "mention",
    "weight": 6,
    "evidence": {
-    "quote": "рана+CI+закон рождения (принцип №7 канона 27). Use this template → оснащённый орган. | | [polymath-atlas-v107](polymath-atlas-v107) | ПОЛИМАТ-УЛЕЙ | 328 | 5936 KB | POLYMATH-ATLAS v107.1-FINAL —",
+    "quote": "онов L1-L6, инвариант I_K. Машинная программа R11-R49 (наблюдение -> атака -> патч). | | [polymath-atlas-v107](polymath-atlas-v107) | ПОЛИМАТ-УЛЕЙ | 351 | 5975 KB | POLYMATH-ATLAS v107.1-FINAL —",
     "occurrences": 6
    }
   },
@@ -2826,7 +2859,7 @@
    "kind": "mention",
    "weight": 6,
    "evidence": {
-    "quote": "ИН», 98 статей, XIX глав, стенд singulyar_host v3.2. РЕВО В ОСНОВЕ ВСЕГО · REVE=РЕВО | | [release-vault](release-vault) | РЕВО·ЭКСПОЗИЦИИ | 612 | 7096 KB | release-vault — Шифрованное хранилище",
+    "quote": "ИН», 98 статей, XIX глав, стенд singulyar_host v3.2. РЕВО В ОСНОВЕ ВСЕГО · REVE=РЕВО | | [release-vault](release-vault) | РЕВО·ЭКСПОЗИЦИИ | 648 | 7252 KB | release-vault — Шифрованное хранилище",
     "occurrences": 6
    }
   },
@@ -2861,12 +2894,22 @@
    }
   },
   {
+   "a": "witness-protocol",
+   "b": "rtynbirf",
+   "kind": "mention",
+   "weight": 6,
+   "evidence": {
+    "quote": "on3 -m unittest discover -s tests -v ``` ## Происхождение Практика родилась в организме rtynbirf: автомат `invariant-witness` (87 тел флота), такты pentad, `claim→evidence` в lex-domus,",
+    "occurrences": 6
+   }
+  },
+  {
    "a": "karta",
    "b": "cell-swarm",
    "kind": "mention",
    "weight": 5,
    "evidence": {
-    "quote": "ВАН | 1446 | 73805 KB | SSOT-хаб: реестр проектов, проверенные SHA, конституция веса | | [cell-swarm](cell-swarm) | РОЙ·ЯЧЕЙКИ | 1060 | 6910 KB | РОЙ (Cell Swarm) — сингулярная эмерджентная",
+    "quote": "ВАН | 1526 | 73933 KB | SSOT-хаб: реестр проектов, проверенные SHA, конституция веса | | [cell-swarm](cell-swarm) | РОЙ·ЯЧЕЙКИ | 1105 | 6836 KB | РОЙ (Cell Swarm) — сингулярная эмерджентная",
     "occurrences": 5
    }
   },
@@ -2876,7 +2919,7 @@
    "kind": "mention",
    "weight": 5,
    "evidence": {
-    "quote": "без контента. PID 0 системы: удаление ломает boot. GET -> 204, POST/PUT -> 403 Void. | | [lex-naturae](lex-naturae) | ДОКТРИНА·КАНОН | 242 | 2862 KB | Lex Naturae — claim/evidence ledger. Sep",
+    "quote": "без контента. PID 0 системы: удаление ломает boot. GET -> 204, POST/PUT -> 403 Void. | | [lex-naturae](lex-naturae) | ДОКТРИНА·КАНОН | 243 | 2872 KB | Lex Naturae — claim/evidence ledger. Sep",
     "occurrences": 5
    }
   },
@@ -2916,7 +2959,7 @@
    "kind": "mention",
    "weight": 4,
    "evidence": {
-    "quote": "— метаоператор M, Ψ-эмерджентность, Reconcile, свидетель W; 31 тест; CI eженедельно | | [.github](.github) | АККАУНТ-ОБОЛОЧКА | 1615 | 7306 KB | инженерный хаб аккаунта rtynbirf: законы,",
+    "quote": "ЛЬТИАГЕНТ · живая кузня: рой агентов, офлайн-вселенная, ни одного стороннего виджета | | [.github](.github) | АККАУНТ-ОБОЛОЧКА | 1687 | 7384 KB | инженерный хаб аккаунта rtynbirf: законы,",
     "occurrences": 4
    }
   },
@@ -2926,7 +2969,7 @@
    "kind": "mention",
    "weight": 4,
    "evidence": {
-    "quote": "КСПОЗИЦИИ | 632 | 12882 KB | REVO — автономный прототип метода Reve: layout → render | | [agryp](agryp) | ЯДРО·ДЕКЛАРАЦИИ | 624 | 4442 KB | agryp — неспящий супервизор агентов уровня PI",
+    "quote": "ledger, drift sentinel, per-feature undo, effect verification. PowerShell prototype. | | [agryp](agryp) | ЯДРО·ДЕКЛАРАЦИИ | 659 | 4573 KB | agryp — неспящий супервизор агентов уровня PI",
     "occurrences": 4
    }
   },
@@ -2936,7 +2979,7 @@
    "kind": "mention",
    "weight": 4,
    "evidence": {
-    "quote": "мультиагента-архитектора. Архитектура, журнал операций, пломбы, stdlib-инструменты. | | [cell65-host](cell65-host) | РОЙ·ЯЧЕЙКИ | 666 | 6722 KB | cell65-host — Антицензор (Chrome MV3): PAC/D",
+    "quote": "аптации связи · караоке-вселенная RUVSON · хаб + 52 двери · PWA (офлайн, без слежки) | | [cell65-host](cell65-host) | РОЙ·ЯЧЕЙКИ | 701 | 6913 KB | cell65-host — Антицензор (Chrome MV3): PAC/D",
     "occurrences": 4
    }
   },
@@ -2946,7 +2989,7 @@
    "kind": "mention",
    "weight": 4,
    "evidence": {
-    "quote": "триггеры, ноль открытых состояний и ноль уведомлений. Слой 3 дома поверх repo-doctrine и domovoy-ritual | | [polymat-hive](polymat-hive) | ПОЛИМАТ-УЛЕЙ | 727 | 2827 KB | 🐝 Живой репозиторий-орг",
+    "quote": "триггеры, ноль открытых состояний и ноль уведомлений. Слой 3 дома поверх repo-doctrine и domovoy-ritual | | [polymat-hive](polymat-hive) | ПОЛИМАТ-УЛЕЙ | 764 | 2751 KB | 🐝 Живой репозиторий-орг",
     "occurrences": 4
    }
   },
@@ -2956,7 +2999,7 @@
    "kind": "mention",
    "weight": 4,
    "evidence": {
-    "quote": "ЛОЧКА | 1615 | 7306 KB | инженерный хаб аккаунта rtynbirf: законы, протоколы, раунды | | [index](index) | НЕРАЗДЕКОДИРОВАН | 1446 | 73805 KB | SSOT-хаб: реестр проектов, проверенные SHA",
+    "quote": "— метаоператор M, Ψ-эмерджентность, Reconcile, свидетель W; 31 тест; CI eженедельно | | [index](index) | НЕРАЗДЕКОДИРОВАН | 1526 | 73933 KB | SSOT-хаб: реестр проектов, проверенные SHA",
     "occurrences": 4
    }
   },
@@ -2966,7 +3009,7 @@
    "kind": "mention",
    "weight": 4,
    "evidence": {
-    "quote": "SINGULYAR Emergent Intent Runtime v0.6. 35 ADRs. make verify 33/33. 290 tests green. | | [khozyain](khozyain) | ЯДРО·ДЕКЛАРАЦИИ | 770 | 3448 KB | ХОЗЯИН ДОМА — аккаунт-уровневый автомат со",
+    "quote": "SINGULYAR Emergent Intent Runtime v0.6. 35 ADRs. make verify 33/33. 290 tests green. | | [khozyain](khozyain) | ЯДРО·ДЕКЛАРАЦИИ | 805 | 3594 KB | ХОЗЯИН ДОМА — аккаунт-уровневый автомат со",
     "occurrences": 4
    }
   },
@@ -2976,7 +3019,7 @@
    "kind": "mention",
    "weight": 4,
    "evidence": {
-    "quote": "2, было 87 — факт census 2026-12-09: 91 публичных, 1 fork) — РАССИНХРОН-2 закрыт журналом lex-domus), стратегия слоёв | | [combain-v2](combain-v2) | РОЙ·ЯЧЕЙКИ | 615 | 2876 KB | COMBAIN v2",
+    "quote": "2, было 87 — факт census 2026-12-09: 91 публичных, 1 fork) — РАССИНХРОН-2 закрыт журналом lex-domus), стратегия слоёв | | [voice-atlas-llm](voice-atlas-llm) | АТЛАСЫ·ЭПОХИ | 651 | 71024 KB",
     "occurrences": 4
    }
   },
@@ -2986,7 +3029,7 @@
    "kind": "mention",
    "weight": 4,
    "evidence": {
-    "quote": "ledger, drift sentinel, per-feature undo, effect verification. PowerShell prototype. | | [markitdown](markitdown) | ФОРК | 632 | 12001 KB | MarkItDown · форк microsoft/markitdown в составе ф",
+    "quote": "·ЭКСПОЗИЦИИ | 648 | 7252 KB | release-vault — Шифрованное хранилище релизных ассетов | | [markitdown](markitdown) | ФОРК | 644 | 12013 KB | MarkItDown · форк microsoft/markitdown в составе ф",
     "occurrences": 4
    }
   },
@@ -2996,7 +3039,7 @@
    "kind": "mention",
    "weight": 4,
    "evidence": {
-    "quote": "nciliation Engine v0.8.3: неразрушающее сведение ветвей становления. H_до ⊆ H_после. | | [meta-layer-kit](meta-layer-kit) | НЕРАЗДЕКОДИРОВАН | 411 | 1790 KB | meta-layer-kit: единый ZIP набора м",
+    "quote": "и защита (Free vs Pro), безопасность, проверенная API-шпаргалка, журнал верификации | | [meta-layer-kit](meta-layer-kit) | НЕРАЗДЕКОДИРОВАН | 446 | 1926 KB | meta-layer-kit: единый ZIP набора м",
     "occurrences": 4
    }
   },
@@ -3006,7 +3049,7 @@
    "kind": "mention",
    "weight": 4,
    "evidence": {
-    "quote": "SINGULYAR × A0 — independent audit (PACKAGE VALID + BRIDGE VALID) and R4 port design | | [mirror-vault](mirror-vault) | НЕРАЗДЕКОДИРОВАН | 177 | 755 KB | Зеркало-хранилище аккаунта rtynbirf: r",
+    "quote": "инус-фонда дома (Н-10 · ADR-0007): Pages отдаёт ACAO:* для лестницы WebAudio плееров | | [mirror-vault](mirror-vault) | НЕРАЗДЕКОДИРОВАН | 191 | 776 KB | Зеркало-хранилище аккаунта rtynbirf: r",
     "occurrences": 4
    }
   },
@@ -3016,7 +3059,7 @@
    "kind": "mention",
    "weight": 4,
    "evidence": {
-    "quote": "лагов, защита веток, токены, конвенции агентов, аварийные процедуры, карта аккаунта. | | [polymath-multiagent](polymath-multiagent) | ПОЛИМАТ-УЛЕЙ | 877 | 5132 KB | 🧠 Полимат = Мультиагент — параллел",
+    "quote": "имых результатов), сборки WinPE, сессии. Правила ведения — в rtynbirf/repo-doctrine. | | [polymath-multiagent](polymath-multiagent) | ПОЛИМАТ-УЛЕЙ | 899 | 5167 KB | 🧠 Полимат = Мультиагент — параллел",
     "occurrences": 4
    }
   },
@@ -3026,7 +3069,17 @@
    "kind": "mention",
    "weight": 4,
    "evidence": {
-    "quote": "arm) — сингулярная эмерджентная архитектура: клетка, окно, указатели, храповик, семя | | [repo-doctrine](repo-doctrine) | ДОКТРИНА·КАНОН | 918 | 6412 KB | Доктрина настройки GitHub-репозиториев",
+    "quote": "arm) — сингулярная эмерджентная архитектура: клетка, окно, указатели, храповик, семя | | [repo-doctrine](repo-doctrine) | ДОКТРИНА·КАНОН | 954 | 6776 KB | Доктрина настройки GitHub-репозиториев",
+    "occurrences": 4
+   }
+  },
+  {
+   "a": "karta",
+   "b": "revo",
+   "kind": "mention",
+   "weight": 4,
+   "evidence": {
+    "quote": "<!--ФОРЖ:ПАСПОРТ:НАЧАЛО--> <div align=\"center\"> <img src=\"revo-page.svg\" width=\"100%\" alt=\"РЕВО-паспорт страницы karta в каноне ORNAMENTAL MYTHO-REALISM",
     "occurrences": 4
    }
   },
@@ -3036,7 +3089,7 @@
    "kind": "mention",
    "weight": 4,
    "evidence": {
-    "quote": "нифестом. Windows (cmd+PowerShell) и Linux (bash+xorriso). Ноль прав администратора. | | [rumu](rumu) | НЕРАЗДЕКОДИРОВАН | 318 | 3098 KB | ⚡ СИНГУЛЯР РУМУ — Sovereign BL/GL Streaming.",
+    "quote": "нифестом. Windows (cmd+PowerShell) и Linux (bash+xorriso). Ноль прав администратора. | | [rumu](rumu) | НЕРАЗДЕКОДИРОВАН | 341 | 3132 KB | ⚡ СИНГУЛЯР РУМУ — Sovereign BL/GL Streaming.",
     "occurrences": 4
    }
   },
@@ -3046,7 +3099,7 @@
    "kind": "mention",
    "weight": 4,
    "evidence": {
-    "quote": "33 KB | Самодостаточный философский артефакт о языке, теле и опыте. δ requires body. | | [universal-agent](universal-agent) | РОЙ·ЯЧЕЙКИ | 273 | 4367 KB | Универсальный Целостный Агент (ЦУА) v0.x",
+    "quote": "67 KB | Самодостаточный философский артефакт о языке, теле и опыте. δ requires body. | | [universal-agent](universal-agent) | РОЙ·ЯЧЕЙКИ | 297 | 4486 KB | Универсальный Целостный Агент (ЦУА) v0.x",
     "occurrences": 4
    }
   },
@@ -3216,7 +3269,7 @@
    "kind": "mention",
    "weight": 3,
    "evidence": {
-    "quote": "не исключает / Parallel multi-agent orchestration: skills complement, never exclude | | [H-PE11-PHOENIX](H-PE11-PHOENIX) | SINGULYAR | 873 | 21231 KB | PHOENIX-11: ворклог операций TH-* (журнал",
+    "quote": "лагов, защита веток, токены, конвенции агентов, аварийные процедуры, карта аккаунта. | | [H-PE11-PHOENIX](H-PE11-PHOENIX) | SINGULYAR | 909 | 17684 KB | PHOENIX-11: ворклог операций TH-* (журнал",
     "occurrences": 3
    }
   },
@@ -3226,7 +3279,7 @@
    "kind": "mention",
    "weight": 3,
    "evidence": {
-    "quote": "ции структуры графа задач (полукольца, Кана, критпуть, резервы, надёжность, крэшинг) | | [POLYMATH-ATLAS-GESTALT-CANON](POLYMATH-ATLAS-GESTALT-CANON) | НЕРАЗДЕКОДИРОВАН | 314 | 3825 KB | Полимат-Атлас-Гешталь",
+    "quote": "ции структуры графа задач (полукольца, Кана, критпуть, резервы, надёжность, крэшинг) | | [POLYMATH-ATLAS-GESTALT-CANON](POLYMATH-ATLAS-GESTALT-CANON) | НЕРАЗДЕКОДИРОВАН | 334 | 3858 KB | Полимат-Атлас-Гешталь",
     "occurrences": 3
    }
   },
@@ -3236,7 +3289,7 @@
    "kind": "mention",
    "weight": 3,
    "evidence": {
-    "quote": "РОВАН | 541 | 2925 KB | Знания дома: канон-тексты, гайды, досье — место по канону §4 | | [assembly-protocol](assembly-protocol) | ДОКТРИНА·КАНОН | 522 | 3144 KB | Верификация через исполнение: прот",
+    "quote": "НЕРАЗДЕКОДИРОВАН | 580 | 2149 KB | Код дома: скрипты и снипеты — место по канону §4 | | [assembly-protocol](assembly-protocol) | ДОКТРИНА·КАНОН | 557 | 3034 KB | Верификация через исполнение: прот",
     "occurrences": 3
    }
   },
@@ -3246,7 +3299,7 @@
    "kind": "mention",
    "weight": 3,
    "evidence": {
-    "quote": "зла (уравнение ρ̇, GENESIS_EXEC, VOLATILE_META, CANCER_FILTER). stdlib-only, офлайн. | | [cell-rs](cell-rs) | РОЙ·ЯЧЕЙКИ | 578 | 5708 KB | Первая Rust-клетка роя: ядро контура сверки — To",
+    "quote": "зла (уравнение ρ̇, GENESIS_EXEC, VOLATILE_META, CANCER_FILTER). stdlib-only, офлайн. | | [cell-rs](cell-rs) | РОЙ·ЯЧЕЙКИ | 613 | 5854 KB | Первая Rust-клетка роя: ядро контура сверки — To",
     "occurrences": 3
    }
   },
@@ -3256,7 +3309,7 @@
    "kind": "mention",
    "weight": 3,
    "evidence": {
-    "quote": "[polymath-core](polymath-core) | ПОЛИМАТ-УЛЕЙ | 551 | 55491 KB | КНИГА ПОЛИМАТ-ЯДРА | | [code](code) | НЕРАЗДЕКОДИРОВАН | 546 | 2227 KB | Код дома: скрипты и снипеты — место по канону",
+    "quote": "ет факты (fact = bytes). Emergent core v1.0: SKI/BCI/chem + сердцебиение каждые 6 ч. | | [code](code) | НЕРАЗДЕКОДИРОВАН | 580 | 2149 KB | Код дома: скрипты и снипеты — место по канону",
     "occurrences": 3
    }
   },
@@ -3266,7 +3319,7 @@
    "kind": "mention",
    "weight": 3,
    "evidence": {
-    "quote": "09: 91 публичных, 1 fork) — РАССИНХРОН-2 закрыт журналом lex-domus), стратегия слоёв | | [combain-v2](combain-v2) | РОЙ·ЯЧЕЙКИ | 615 | 2876 KB | COMBAIN v2 — self-hosted messenger | | [voice",
+    "quote": "нглмент, TTS/VC/SVC/SVS) — LoRA-обучение на корпусе атласа 2026, RAG, гейты качества | | [combain-v2](combain-v2) | РОЙ·ЯЧЕЙКИ | 649 | 3022 KB | COMBAIN v2 — self-hosted messenger | | [ediny",
     "occurrences": 3
    }
   },
@@ -3276,7 +3329,7 @@
    "kind": "mention",
    "weight": 3,
    "evidence": {
-    "quote": "OF, RELATED, COMPLEMENTARY, MEMBER-OF, INSTANCE, FRAMEWORK · stdlib · unittest 11/11 | | [commons](commons) | НЕРАЗДЕКОДИРОВАН | 461 | 7327 KB | COMMONS — один организм из лучших открытых",
+    "quote": "nciliation Engine v0.8.3: неразрушающее сведение ветвей становления. H_до ⊆ H_после. | | [commons](commons) | НЕРАЗДЕКОДИРОВАН | 483 | 7372 KB | COMMONS — один организм из лучших открытых",
     "occurrences": 3
    }
   },
@@ -3286,7 +3339,7 @@
    "kind": "mention",
    "weight": 3,
    "evidence": {
-    "quote": "инус-фонда дома (Н-10 · ADR-0007): Pages отдаёт ACAO:* для лестницы WebAudio плееров | | [disciplina-myshleniya](disciplina-myshleniya) | НЕРАЗДЕКОДИРОВАН | 227 | 1237 KB | ДИСЦИПЛИНА МЫШЛЕНИЯ = МЕХАНИ",
+    "quote": "еское тело мозга; с 0.6.0 слит в polymath-multiagent/universal. Архив происхождения. | | [disciplina-myshleniya](disciplina-myshleniya) | НЕРАЗДЕКОДИРОВАН | 249 | 1217 KB | ДИСЦИПЛИНА МЫШЛЕНИЯ = МЕХАНИ",
     "occurrences": 3
    }
   },
@@ -3296,7 +3349,7 @@
    "kind": "mention",
    "weight": 3,
    "evidence": {
-    "quote": "ы с территорией ловится, а не прячется. Ритуалы: СВЕРКА / ВЫЖИВАНИЕ / НОЧЬ-БЕЗ-СЕТИ. | | [dogovor](dogovor) | НЕРАЗДЕКОДИРОВАН | 506 | 2653 KB | Договор агента: правила, которыми роя связ",
+    "quote": "висимых исполнителей, шесть вердиктов, ЗАПЛАТ-6. Место второго исполнителя свободно. | | [dogovor](dogovor) | НЕРАЗДЕКОДИРОВАН | 541 | 2787 KB | Договор агента: правила, которыми роя связ",
     "occurrences": 3
    }
   },
@@ -3306,7 +3359,7 @@
    "kind": "mention",
    "weight": 3,
    "evidence": {
-    "quote": "TML-экспозиция: 5 эпох, таймлайн, WCAG+APCA, один файл 267 КБ, ноль внешних запросов | | [domovenok](domovenok) | ДОМОВОЙ | 306 | 3867 KB | 🏠 Командный центр дома: задачи, комнаты, расходы",
+    "quote": "TML-экспозиция: 5 эпох, таймлайн, WCAG+APCA, один файл 267 КБ, ноль внешних запросов | | [domovenok](domovenok) | ДОМОВОЙ | 329 | 3905 KB | 🏠 Командный центр дома: задачи, комнаты, расходы",
     "occurrences": 3
    }
   },
@@ -3316,7 +3369,7 @@
    "kind": "mention",
    "weight": 3,
    "evidence": {
-    "quote": "· фасад вселенной rtynbirf · LACORNIA player (быв. ЛАКОРНИЯ · MEGA-PLAYER SINGULYAR) | | [domovoy-tweaker](domovoy-tweaker) | ДОМОВОЙ | 633 | 7104 KB | ДОМОВОЙ / MEGA=TWEAKER — Windows tweaker as",
+    "quote": "КСПОЗИЦИИ | 669 | 13073 KB | REVO — автономный прототип метода Reve: layout → render | | [domovoy-tweaker](domovoy-tweaker) | ДОМОВОЙ | 668 | 7316 KB | ДОМОВОЙ / MEGA=TWEAKER — Windows tweaker as",
     "occurrences": 3
    }
   },
@@ -3326,7 +3379,7 @@
    "kind": "mention",
    "weight": 3,
    "evidence": {
-    "quote": "еское тело мозга; с 0.6.0 слит в polymath-multiagent/universal. Архив происхождения. | | [door-zero](door-zero) | ЯДРО·ДЕКЛАРАЦИИ | 244 | 2835 KB | Door Zero: дверь без контента. PID 0 сист",
+    "quote": "0). Голова=свёртка SHA-256 журнала. Реестр практик PID0. 67/67 тестов, stdlib-only. | | [door-zero](door-zero) | ЯДРО·ДЕКЛАРАЦИИ | 245 | 2849 KB | Door Zero: дверь без контента. PID 0 сист",
     "occurrences": 3
    }
   },
@@ -3336,7 +3389,7 @@
    "kind": "mention",
    "weight": 3,
    "evidence": {
-    "quote": "нглмент, TTS/VC/SVC/SVS) — LoRA-обучение на корпусе атласа 2026, RAG, гейты качества | | [edinyy-svod](edinyy-svod) | ДОКТРИНА·КАНОН | 612 | 3665 KB | ЕДИНЫЙ СВОД — Конституция Хозяина 4.2: о",
+    "quote": "in-v2](combain-v2) | РОЙ·ЯЧЕЙКИ | 649 | 3022 KB | COMBAIN v2 — self-hosted messenger | | [edinyy-svod](edinyy-svod) | ДОКТРИНА·КАНОН | 648 | 3963 KB | ЕДИНЫЙ СВОД — Конституция Хозяина 4.2: о",
     "occurrences": 3
    }
   },
@@ -3346,7 +3399,7 @@
    "kind": "mention",
    "weight": 3,
    "evidence": {
-    "quote": "идор — тональность подстраивается под певца. Vanilla JS + WebAudio, zero-dependency. | | [ekonomika](ekonomika) | АТЛАСЫ·ЭПОХИ | 567 | 13643 KB | КНИГА ЭКОНОМИКИ | | [invariant-manifest](in",
+    "quote": "racker/ads/CNAME domains blocked 100% on-device. No account, no cloud, no telemetry. | | [ekonomika](ekonomika) | АТЛАСЫ·ЭПОХИ | 603 | 13776 KB | КНИГА ЭКОНОМИКИ | | [karaoke-dream](karaoke",
     "occurrences": 3
    }
   },
@@ -3356,7 +3409,7 @@
    "kind": "mention",
    "weight": 3,
    "evidence": {
-    "quote": "r) | РОЙ·ЯЧЕЙКИ | 604 | 7705 KB | Neutral Browser — НЕЙТРАЛЬНЫЙ БРАУЗЕР ПОЛЬЗОВАТЕЛЯ | | [ekspozicii](ekspozicii) | РЕВО·ЭКСПОЗИЦИИ | 583 | 15927 KB | КНИГА ЭКСПОЗИЦИЙ | | [runtime-protocol]",
+    "quote": "r) | РОЙ·ЯЧЕЙКИ | 640 | 8101 KB | Neutral Browser — НЕЙТРАЛЬНЫЙ БРАУЗЕР ПОЛЬЗОВАТЕЛЯ | | [ekspozicii](ekspozicii) | РЕВО·ЭКСПОЗИЦИИ | 617 | 16058 KB | КНИГА ЭКСПОЗИЦИЙ | | [runtime-protocol]",
     "occurrences": 3
    }
   },
@@ -3366,7 +3419,7 @@
    "kind": "mention",
    "weight": 3,
    "evidence": {
-    "quote": "21074 KB | КНИГА RUVSON | | [uace](uace) | ПОЛИМАТ-УЛЕЙ | 559 | 8191 KB | КНИГА UACE | | [factum](factum) | НЕРАЗДЕКОДИРОВАН | 551 | 2616 KB | ФАКТУМ (FACTUM) — сердце улья: ФСМ-автомат",
+    "quote": "[polymath-core](polymath-core) | ПОЛИМАТ-УЛЕЙ | 587 | 55409 KB | КНИГА ПОЛИМАТ-ЯДРА | | [factum](factum) | НЕРАЗДЕКОДИРОВАН | 585 | 2560 KB | ФАКТУМ (FACTUM) — сердце улья: ФСМ-автомат",
     "occurrences": 3
    }
   },
@@ -3376,7 +3429,7 @@
    "kind": "mention",
    "weight": 3,
    "evidence": {
-    "quote": "ranges, graph conflict detection. v0.7 — audited by Z.ai, 70/70 tests, BOM-tolerant. | | [fond-host](fond-host) | НЕРАЗДЕКОДИРОВАН | 237 | 2537 KB | CORS-хост минус-фонда дома (Н-10 · ADR-0",
+    "quote": "ranges, graph conflict detection. v0.7 — audited by Z.ai, 70/70 tests, BOM-tolerant. | | [fond-host](fond-host) | НЕРАЗДЕКОДИРОВАН | 238 | 2545 KB | CORS-хост минус-фонда дома (Н-10 · ADR-0",
     "occurrences": 3
    }
   },
@@ -3386,7 +3439,7 @@
    "kind": "mention",
    "weight": 3,
    "evidence": {
-    "quote": "КНИГА LEAN-КАНОНА | | [domovoy](domovoy) | ДОМОВОЙ | 570 | 19386 KB | КНИГА ДОМОВОГО | | [free-man](free-man) | ЯДРО·ДЕКЛАРАЦИИ | 570 | 2941 KB | FREE MAN 0.2.2 — browser autonomy for Chro",
+    "quote": "КНИГА LEAN-КАНОНА | | [domovoy](domovoy) | ДОМОВОЙ | 605 | 19508 KB | КНИГА ДОМОВОГО | | [free-man](free-man) | ЯДРО·ДЕКЛАРАЦИИ | 605 | 2865 KB | FREE MAN 0.2.2 — browser autonomy for Chro",
     "occurrences": 3
    }
   },
@@ -3396,7 +3449,7 @@
    "kind": "mention",
    "weight": 3,
    "evidence": {
-    "quote": "ЛЬТИАГЕНТ · живая кузня: рой агентов, офлайн-вселенная, ни одного стороннего виджета | | [genesis-v05](genesis-v05) | НЕРАЗДЕКОДИРОВАН | 1639 | 339858 KB | GENESIS v0.5: Operator Genesis + не",
+    "quote": "ЛОЧКА | 1687 | 7384 KB | инженерный хаб аккаунта rtynbirf: законы, протоколы, раунды | | [genesis-v05](genesis-v05) | НЕРАЗДЕКОДИРОВАН | 1651 | 339887 KB | GENESIS v0.5: Operator Genesis + не",
     "occurrences": 3
    }
   },
@@ -3406,7 +3459,7 @@
    "kind": "mention",
    "weight": 3,
    "evidence": {
-    "quote": "NDITIONAL PASS · seed 7170 · stdlib-only · порождение должно мочь быть опровергнутым | | [github-doctrine](github-doctrine) | ДОКТРИНА·КАНОН | 564 | 5495 KB | КНИГА ДОКТРИНЫ | | [ruvson](ruvson)",
+    "quote": "NDITIONAL PASS · seed 7170 · stdlib-only · порождение должно мочь быть опровергнутым | | [github-doctrine](github-doctrine) | ДОКТРИНА·КАНОН | 600 | 5629 KB | КНИГА ДОКТРИНЫ | | [ruvson](ruvson)",
     "occurrences": 3
    }
   },
@@ -3416,7 +3469,7 @@
    "kind": "mention",
    "weight": 3,
    "evidence": {
-    "quote": "н. ЦЕЛОЕ = ЧЕЛОВЕК > суммы частей. Провенанс: здесь нет ни байта чужого (REUSE 3.3). | | [github-runbook](github-runbook) | ДОКТРИНА·КАНОН | 451 | 5359 KB | Ранбук: настройка GitHub-репозитория",
+    "quote": "н. ЦЕЛОЕ = ЧЕЛОВЕК > суммы частей. Провенанс: здесь нет ни байта чужого (REUSE 3.3). | | [github-runbook](github-runbook) | ДОКТРИНА·КАНОН | 473 | 5418 KB | Ранбук: настройка GitHub-репозитория",
     "occurrences": 3
    }
   },
@@ -3426,7 +3479,7 @@
    "kind": "mention",
    "weight": 3,
    "evidence": {
-    "quote": "смотр измеряются, а не декларируются. Канон v0.7 (main) + летопись v0.3→v0.7 (теги). | | [global-practice-atlas](global-practice-atlas) | НЕРАЗДЕКОДИРОВАН | 495 | 3492 KB | Глобальный атлас практик 202",
+    "quote": "смотр измеряются, а не декларируются. Канон v0.7 (main) + летопись v0.3→v0.7 (теги). | | [global-practice-atlas](global-practice-atlas) | НЕРАЗДЕКОДИРОВАН | 532 | 3651 KB | Глобальный атлас практик 202",
     "occurrences": 3
    }
   },
@@ -3436,7 +3489,7 @@
    "kind": "mention",
    "weight": 3,
    "evidence": {
-    "quote": "Windows 1985-2026: все версии, боли пользователей, продвижение, рейтинг двух полюсов | | [global-video-platforms-registry](global-video-platforms-registry) | АТЛАСЫ·ЭПОХИ | 333 | 5989 KB | Верифицированный реест",
+    "quote": "Windows 1985-2026: все версии, боли пользователей, продвижение, рейтинг двух полюсов | | [global-video-platforms-registry](global-video-platforms-registry) | АТЛАСЫ·ЭПОХИ | 357 | 6027 KB | Верифицированный реест",
     "occurrences": 3
    }
   },
@@ -3446,7 +3499,7 @@
    "kind": "mention",
    "weight": 3,
    "evidence": {
-    "quote": "НД-АВТОМАТ 71x6 в CI; корпус+пломбы sha256; экспозиция 71 страница; звук-сверка 1/71 | | [hologram](hologram) | РОЙ·ЯЧЕЙКИ | 617 | 3619 KB | осколок знает целое: Merkle-осколки + Рид-Солом",
+    "quote": "НД-АВТОМАТ 71x6 в CI; корпус+пломбы sha256; экспозиция 71 страница; звук-сверка 1/71 | | [hologram](hologram) | РОЙ·ЯЧЕЙКИ | 655 | 3791 KB | осколок знает целое: Merkle-осколки + Рид-Солом",
     "occurrences": 3
    }
   },
@@ -3456,7 +3509,7 @@
    "kind": "mention",
    "weight": 3,
    "evidence": {
-    "quote": "ns — Copilot, локальный GGUF-нейромозг или инстинкты. Открой issue — экипаж ответит. | | [inv-automat](inv-automat) | НЕРАЗДЕКОДИРОВАН | 718 | 5140 KB | КОНЕЧНЫЙ АВТОМАТ инвентаризации: живой",
+    "quote": "ns — Copilot, локальный GGUF-нейромозг или инстинкты. Открой issue — экипаж ответит. | | [inv-automat](inv-automat) | НЕРАЗДЕКОДИРОВАН | 745 | 5366 KB | КОНЕЧНЫЙ АВТОМАТ инвентаризации: живой",
     "occurrences": 3
    }
   },
@@ -3466,7 +3519,7 @@
    "kind": "mention",
    "weight": 3,
    "evidence": {
-    "quote": "ndency. | | [ekonomika](ekonomika) | АТЛАСЫ·ЭПОХИ | 567 | 13643 KB | КНИГА ЭКОНОМИКИ | | [invariant-manifest](invariant-manifest) | НЕРАЗДЕКОДИРОВАН | 565 | 4323 KB | МАНИФЕСТ ИНВАРИАНТА · FORK 3 ·",
+    "quote": "идор — тональность подстраивается под певца. Vanilla JS + WebAudio, zero-dependency. | | [invariant-manifest](invariant-manifest) | НЕРАЗДЕКОДИРОВАН | 601 | 4461 KB | МАНИФЕСТ ИНВАРИАНТА · FORK 3 ·",
     "occurrences": 3
    }
   },
@@ -3476,7 +3529,7 @@
    "kind": "mention",
    "weight": 3,
    "evidence": {
-    "quote": "racker/ads/CNAME domains blocked 100% on-device. No account, no cloud, no telemetry. | | [karaoke-dream](karaoke-dream) | РЕВО·ЭКСПОЗИЦИИ | 568 | 6393 KB | Браузерное караоке мечты: неон, гид-в",
+    "quote": "emetry. | | [ekonomika](ekonomika) | АТЛАСЫ·ЭПОХИ | 603 | 13776 KB | КНИГА ЭКОНОМИКИ | | [karaoke-dream](karaoke-dream) | РЕВО·ЭКСПОЗИЦИИ | 602 | 6570 KB | Браузерное караоке мечты: неон, гид-в",
     "occurrences": 3
    }
   },
@@ -3486,7 +3539,7 @@
    "kind": "mention",
    "weight": 3,
    "evidence": {
-    "quote": "НЕРАЗДЕКОДИРОВАН | 546 | 2227 KB | Код дома: скрипты и снипеты — место по канону §4 | | [kb](kb) | НЕРАЗДЕКОДИРОВАН | 541 | 2925 KB | Знания дома: канон-тексты, гайды, досье — место",
+    "quote": "НИГА ДОКТРИНЫ | | [ruvson](ruvson) | РЕВО·ЭКСПОЗИЦИИ | 598 | 21203 KB | КНИГА RUVSON | | [kb](kb) | НЕРАЗДЕКОДИРОВАН | 594 | 3750 KB | Знания дома: канон-тексты, гайды, досье — место",
     "occurrences": 3
    }
   },
@@ -3496,7 +3549,7 @@
    "kind": "mention",
    "weight": 3,
    "evidence": {
-    "quote": "Exporter (Evidence First, PML-PANEL 1.0 / PML-STRUCT canon). Final: v29.0.1-evidence | | [language-through-the-ages](language-through-the-ages) | АТЛАСЫ·ЭПОХИ | 327 | 7172 KB | Язык сквозь эпохи — автономн",
+    "quote": "Exporter (Evidence First, PML-PANEL 1.0 / PML-STRUCT canon). Final: v29.0.1-evidence | | [language-through-the-ages](language-through-the-ages) | АТЛАСЫ·ЭПОХИ | 350 | 7118 KB | Язык сквозь эпохи — автономн",
     "occurrences": 3
    }
   },
@@ -3506,7 +3559,7 @@
    "kind": "mention",
    "weight": 3,
    "evidence": {
-    "quote": "ура сверки — Tolerance/reconcile/Phase, sha256, байт-цепь. Кровь одна во всех телах. | | [lean-canon](lean-canon) | ДОКТРИНА·КАНОН | 573 | 12101 KB | КНИГА LEAN-КАНОНА | | [domovoy](domovoy)",
+    "quote": "ура сверки — Tolerance/reconcile/Phase, sha256, байт-цепь. Кровь одна во всех телах. | | [lean-canon](lean-canon) | ДОКТРИНА·КАНОН | 609 | 12245 KB | КНИГА LEAN-КАНОНА | | [domovoy](domovoy)",
     "occurrences": 3
    }
   },
@@ -3516,7 +3569,7 @@
    "kind": "mention",
    "weight": 3,
    "evidence": {
-    "quote": "и роя связывает себя сам. Правило = карточка 6 строк + автомат. Страж на каждый пуш. | | [lfs-core](lfs-core) | НЕРАЗДЕКОДИРОВАН | 504 | 3394 KB | Испытательный стенд автономного агента: ц",
+    "quote": "и роя связывает себя сам. Правило = карточка 6 строк + автомат. Страж на каждый пуш. | | [lfs-core](lfs-core) | НЕРАЗДЕКОДИРОВАН | 540 | 3328 KB | Испытательный стенд автономного агента: ц",
     "occurrences": 3
    }
   },
@@ -3526,7 +3579,7 @@
    "kind": "mention",
    "weight": 3,
    "evidence": {
-    "quote": "FIED userscripts + Cookie Vault MV3 extension. 0 network. Machine-verified releases. | | [linguistic-code](linguistic-code) | АТЛАСЫ·ЭПОХИ | 296 | 2533 KB | Самодостаточный философский артефакт о",
+    "quote": "FIED userscripts + Cookie Vault MV3 extension. 0 network. Machine-verified releases. | | [linguistic-code](linguistic-code) | АТЛАСЫ·ЭПОХИ | 319 | 2567 KB | Самодостаточный философский артефакт о",
     "occurrences": 3
    }
   },
@@ -3536,7 +3589,7 @@
    "kind": "mention",
    "weight": 3,
    "evidence": {
-    "quote": "и защита (Free vs Pro), безопасность, проверенная API-шпаргалка, журнал верификации | | [nemoy-svidetel](nemoy-svidetel) | НЕРАЗДЕКОДИРОВАН | 447 | 1976 KB | НЕМОЙ СВИДЕТЕЛЬ · Genesis Engine —",
+    "quote": "OF, RELATED, COMPLEMENTARY, MEMBER-OF, INSTANCE, FRAMEWORK · stdlib · unittest 11/11 | | [nemoy-svidetel](nemoy-svidetel) | НЕРАЗДЕКОДИРОВАН | 485 | 2159 KB | НЕМОЙ СВИДЕТЕЛЬ · Genesis Engine —",
     "occurrences": 3
    }
   },
@@ -3546,7 +3599,7 @@
    "kind": "mention",
    "weight": 3,
    "evidence": {
-    "quote": "ВАН | 607 | 2275 KB | МЕТА-КАРТА вселенной из публичного API. Подделка = красный CI. | | [neutral-browser](neutral-browser) | РОЙ·ЯЧЕЙКИ | 604 | 7705 KB | Neutral Browser — НЕЙТРАЛЬНЫЙ БРАУЗЕР ПО",
+    "quote": "itdown в составе флота: витрина upstream-интеграции; Actions включены (allowed: all) | | [neutral-browser](neutral-browser) | РОЙ·ЯЧЕЙКИ | 640 | 8101 KB | Neutral Browser — НЕЙТРАЛЬНЫЙ БРАУЗЕР ПО",
     "occurrences": 3
    }
   },
@@ -3556,7 +3609,7 @@
    "kind": "mention",
    "weight": 3,
    "evidence": {
-    "quote": "видеоплатформ (1032 активных) — окт 2026. CSV/JSON/XLSX/PDF + методология + evidence | | [noosetka](noosetka) | НЕРАЗДЕКОДИРОВАН | 332 | 2447 KB | НООСЕТКА · ПУЛЬТ МИРОВ — бейдж-виджет дом",
+    "quote": "нфигурации железа. 12 софт-компонентов. Пломбы SHA256. Проверяй строкой, не смыслом. | | [noosetka](noosetka) | НЕРАЗДЕКОДИРОВАН | 359 | 2523 KB | НООСЕТКА · ПУЛЬТ МИРОВ — бейдж-виджет дом",
     "occurrences": 3
    }
   },
@@ -3566,7 +3619,7 @@
    "kind": "mention",
    "weight": 3,
    "evidence": {
-    "quote": "ов вымеряется, не декларируется. GHOST → WIRE → LIVE → READY · REVE: layout → render | | [nous](nous) | РОЙ·ЯЧЕЙКИ | 331 | 5699 KB | НОУС — эмерджентное сингулярное репо: конституция д",
+    "quote": "rry, kernel-audited axiom surface. GATE 7R runs as CI — the contract defends itself. | | [nous](nous) | РОЙ·ЯЧЕЙКИ | 343 | 5717 KB | НОУС — эмерджентное сингулярное репо: конституция д",
     "occurrences": 3
    }
   },
@@ -3576,7 +3629,7 @@
    "kind": "mention",
    "weight": 3,
    "evidence": {
-    "quote": "las - Lean 4 Gestalt audit: 7 modules, zero sorry, verbatim imperial session archive | | [os-forge](os-forge) | РОЙ·ЯЧЕЙКИ | 318 | 5741 KB | OS-FORGE v0.1.1 — самодостаточный автономный ба",
+    "quote": "las - Lean 4 Gestalt audit: 7 modules, zero sorry, verbatim imperial session archive | | [os-forge](os-forge) | РОЙ·ЯЧЕЙКИ | 341 | 5689 KB | OS-FORGE v0.1.1 — самодостаточный автономный ба",
     "occurrences": 3
    }
   },
@@ -3586,7 +3639,7 @@
    "kind": "mention",
    "weight": 3,
    "evidence": {
-    "quote": "aim→evidence такт 04:21 UTC — вердикты append-only хеш-цепью, канон lex-naturae v0.7 | | [phoenix-engine](phoenix-engine) | НЕРАЗДЕКОДИРОВАН | 148 | 1864 KB | PHOENIX ENGINE · живой атлас Полима",
+    "quote": "SINGULYAR × A0 — independent audit (PACKAGE VALID + BRIDGE VALID) and R4 port design | | [phoenix-engine](phoenix-engine) | НЕРАЗДЕКОДИРОВАН | 161 | 1885 KB | PHOENIX ENGINE · живой атлас Полима",
     "occurrences": 3
    }
   },
@@ -3596,7 +3649,7 @@
    "kind": "mention",
    "weight": 3,
    "evidence": {
-    "quote": "вкладок + GPC + стирание + экспорты. MV3, Chrome 121+, local-first, ноль телеметрии. | | [pid-integrity](pid-integrity) | НЕРАЗДЕКОДИРОВАН | 50 | 301 KB | Закон Сохранения Целостности (PID — Pr",
+    "quote": "вкладок + GPC + стирание + экспорты. MV3, Chrome 121+, local-first, ноль телеметрии. | | [pid-integrity](pid-integrity) | НЕРАЗДЕКОДИРОВАН | 62 | 316 KB | Закон Сохранения Целостности (PID — Pr",
     "occurrences": 3
    }
   },
@@ -3606,7 +3659,7 @@
    "kind": "mention",
    "weight": 3,
    "evidence": {
-    "quote": "аптации связи · караоке-вселенная RUVSON · хаб + 52 двери · PWA (офлайн, без слежки) | | [polimat-hub](polimat-hub) | ПОЛИМАТ-УЛЕЙ | 691 | 110001 KB | POLIMAT-HUB: место сверок мультиагента-а",
+    "quote": "s-сверка → append-only ledger → Pages-отчёт. клетка генома роя; свидетель — не автор | | [polimat-hub](polimat-hub) | ПОЛИМАТ-УЛЕЙ | 721 | 110092 KB | POLIMAT-HUB: место сверок мультиагента-а",
     "occurrences": 3
    }
   },
@@ -3616,7 +3669,7 @@
    "kind": "mention",
    "weight": 3,
    "evidence": {
-    "quote": "НЕРАЗДЕКОДИРОВАН | 411 | 1790 KB | meta-layer-kit: единый ZIP набора мета-управления | | [polimat-task174](polimat-task174) | ПОЛИМАТ-УЛЕЙ | 393 | 15654 KB | ПОЛИМАТ · TASK174 — протокол проверки",
+    "quote": "НЕРАЗДЕКОДИРОВАН | 446 | 1926 KB | meta-layer-kit: единый ZIP набора мета-управления | | [polimat-task174](polimat-task174) | ПОЛИМАТ-УЛЕЙ | 416 | 15610 KB | ПОЛИМАТ · TASK174 — протокол проверки",
     "occurrences": 3
    }
   },
@@ -3626,7 +3679,7 @@
    "kind": "mention",
    "weight": 3,
    "evidence": {
-    "quote": "ытых состояний и ноль уведомлений. Слой 3 дома поверх repo-doctrine и domovoy-ritual | | [polymat-hive](polymat-hive) | ПОЛИМАТ-УЛЕЙ | 727 | 2827 KB | 🐝 Живой репозиторий-организм: экипаж авто",
+    "quote": "ытых состояний и ноль уведомлений. Слой 3 дома поверх repo-doctrine и domovoy-ritual | | [polymat-hive](polymat-hive) | ПОЛИМАТ-УЛЕЙ | 764 | 2751 KB | 🐝 Живой репозиторий-организм: экипаж авто",
     "occurrences": 3
    }
   },
@@ -3636,7 +3689,7 @@
    "kind": "mention",
    "weight": 3,
    "evidence": {
-    "quote": "рана+CI+закон рождения (принцип №7 канона 27). Use this template → оснащённый орган. | | [polymath-atlas-v107](polymath-atlas-v107) | ПОЛИМАТ-УЛЕЙ | 328 | 5936 KB | POLYMATH-ATLAS v107.1-FINAL — hone",
+    "quote": "онов L1-L6, инвариант I_K. Машинная программа R11-R49 (наблюдение -> атака -> патч). | | [polymath-atlas-v107](polymath-atlas-v107) | ПОЛИМАТ-УЛЕЙ | 351 | 5975 KB | POLYMATH-ATLAS v107.1-FINAL — hone",
     "occurrences": 3
    }
   },
@@ -3646,7 +3699,7 @@
    "kind": "mention",
    "weight": 3,
    "evidence": {
-    "quote": "ет факты (fact = bytes). Emergent core v1.0: SKI/BCI/chem + сердцебиение каждые 6 ч. | | [polymath-core](polymath-core) | ПОЛИМАТ-УЛЕЙ | 551 | 55491 KB | КНИГА ПОЛИМАТ-ЯДРА | | [code](code) | Н",
+    "quote": "ье — место по канону §4 | | [uace](uace) | ПОЛИМАТ-УЛЕЙ | 594 | 8324 KB | КНИГА UACE | | [polymath-core](polymath-core) | ПОЛИМАТ-УЛЕЙ | 587 | 55409 KB | КНИГА ПОЛИМАТ-ЯДРА | | [factum](factum)",
     "occurrences": 3
    }
   },
@@ -3656,7 +3709,7 @@
    "kind": "mention",
    "weight": 3,
    "evidence": {
-    "quote": "G FRAMEWORK (prototype), not a theorem prover. Open verification protocol in README. | | [polymath-gen](polymath-gen) | ПОЛИМАТ-УЛЕЙ | 328 | 14597 KB | ПОЛИМАТ-ГЕН: автономный медиа-агент — за",
+    "quote": "G FRAMEWORK (prototype), not a theorem prover. Open verification protocol in README. | | [polymath-gen](polymath-gen) | ПОЛИМАТ-УЛЕЙ | 351 | 14638 KB | ПОЛИМАТ-ГЕН: автономный медиа-агент — за",
     "occurrences": 3
    }
   },
@@ -3666,7 +3719,7 @@
    "kind": "mention",
    "weight": 3,
    "evidence": {
-    "quote": "имых результатов), сборки WinPE, сессии. Правила ведения — в rtynbirf/repo-doctrine. | | [polymath-os](polymath-os) | ПОЛИМАТ-УЛЕЙ | 842 | 9419 KB | Personal sovereign media-OS. 5-layer LFS-s",
+    "quote": "не исключает / Parallel multi-agent orchestration: skills complement, never exclude | | [polymath-os](polymath-os) | ПОЛИМАТ-УЛЕЙ | 879 | 9720 KB | Personal sovereign media-OS. 5-layer LFS-s",
     "occurrences": 3
    }
   },
@@ -3676,7 +3729,7 @@
    "kind": "mention",
    "weight": 3,
    "evidence": {
-    "quote": "озиция: семь способов мыслить язык (7 эпох × 7 гарнитур, эпистемические комментарии) | | [polymath-stckg-core](polymath-stckg-core) | ПОЛИМАТ-УЛЕЙ | 322 | 3323 KB | ST-CKG → Lean 4 bridge contract: 1",
+    "quote": "озиция: семь способов мыслить язык (7 эпох × 7 гарнитур, эпистемические комментарии) | | [polymath-stckg-core](polymath-stckg-core) | ПОЛИМАТ-УЛЕЙ | 345 | 3265 KB | ST-CKG → Lean 4 bridge contract: 1",
     "occurrences": 3
    }
   },
@@ -3686,7 +3739,17 @@
    "kind": "mention",
    "weight": 3,
    "evidence": {
-    "quote": "26 (Mel-Band RoFormer, Seed-VC, OpenVoice+петля, kNN-VC, CREPE-судья). Голос RUVSON. | | [polymath-tools-atlas](polymath-tools-atlas) | ПОЛИМАТ-УЛЕЙ | 339 | 7254 KB | ПОЛИМАТ · TOOLS-ATLAS — каталог 6",
+    "quote": "26 (Mel-Band RoFormer, Seed-VC, OpenVoice+петля, kNN-VC, CREPE-судья). Голос RUVSON. | | [polymath-tools-atlas](polymath-tools-atlas) | ПОЛИМАТ-УЛЕЙ | 361 | 7295 KB | ПОЛИМАТ · TOOLS-ATLAS — каталог 6",
+    "occurrences": 3
+   }
+  },
+  {
+   "a": "karta",
+   "b": "protochelovek",
+   "kind": "mention",
+   "weight": 3,
+   "evidence": {
+    "quote": "ДЕРЖИТСЯ, Маделунг 4/4, CBF-демо) + ревизия второго исполнителя · тело дома rtynbirf | | [protochelovek](protochelovek) | НЕРАЗДЕКОДИРОВАН | 15 | 1075 KB | Проточеловек — корпус, синтез, аудит",
     "occurrences": 3
    }
   },
@@ -3696,7 +3759,7 @@
    "kind": "mention",
    "weight": 3,
    "evidence": {
-    "quote": "n epochs × seven cyrillic fonts × three story layers, shipped as a finite automaton. | | [red-thread-debt-audit](red-thread-debt-audit) | ДОКТРИНА·КАНОН | 335 | 13801 KB | КРАСНАЯ НИТЬ — аудит динамики",
+    "quote": "n epochs × seven cyrillic fonts × three story layers, shipped as a finite automaton. | | [red-thread-debt-audit](red-thread-debt-audit) | ДОКТРИНА·КАНОН | 358 | 13838 KB | КРАСНАЯ НИТЬ — аудит динамики",
     "occurrences": 3
    }
   },
@@ -3706,7 +3769,7 @@
    "kind": "mention",
    "weight": 3,
    "evidence": {
-    "quote": "с сохранением строк; РЕЛОМАТ 43/43 · 11/11; сверка полным текстом PDF; open_fields=0 | | [relomat](relomat) | НЕРАЗДЕКОДИРОВАН | 463 | 2367 KB | РЕЛОМАТ — канон типизированных отношений к",
+    "quote": "ы с территорией ловится, а не прячется. Ритуалы: СВЕРКА / ВЫЖИВАНИЕ / НОЧЬ-БЕЗ-СЕТИ. | | [relomat](relomat) | НЕРАЗДЕКОДИРОВАН | 499 | 2274 KB | РЕЛОМАТ — канон типизированных отношений к",
     "occurrences": 3
    }
   },
@@ -3716,7 +3779,7 @@
    "kind": "mention",
    "weight": 3,
    "evidence": {
-    "quote": "конституция для человека и агентов, ТЗ форжа ISO, дорожная карта, контур исполнения | | [rent-mechanism-q43](rent-mechanism-q43) | АТЛАСЫ·ЭПОХИ | 331 | 5498 KB | Рентный механизм: ядро Q43 v2, шест",
+    "quote": "рана+CI+закон рождения (принцип №7 канона 27). Use this template → оснащённый орган. | | [rent-mechanism-q43](rent-mechanism-q43) | АТЛАСЫ·ЭПОХИ | 353 | 5535 KB | Рентный механизм: ядро Q43 v2, шест",
     "occurrences": 3
    }
   },
@@ -3726,17 +3789,7 @@
    "kind": "mention",
    "weight": 3,
    "evidence": {
-    "quote": "онов L1-L6, инвариант I_K. Машинная программа R11-R49 (наблюдение -> атака -> патч). | | [repo-seed](repo-seed) | НЕРАЗДЕКОДИРОВАН | 330 | 2325 KB | Зерно дома: шаблон новорождённого — мемб",
-    "occurrences": 3
-   }
-  },
-  {
-   "a": "karta",
-   "b": "revo",
-   "kind": "mention",
-   "weight": 3,
-   "evidence": {
-    "quote": "itdown в составе флота: витрина upstream-интеграции; Actions включены (allowed: all) | | [revo](revo) | РЕВО·ЭКСПОЗИЦИИ | 632 | 12882 KB | REVO — автономный прототип метода Reve: layou",
+    "quote": "видеоплатформ (1032 активных) — окт 2026. CSV/JSON/XLSX/PDF + методология + evidence | | [repo-seed](repo-seed) | НЕРАЗДЕКОДИРОВАН | 354 | 2366 KB | Зерно дома: шаблон новорождённого — мемб",
     "occurrences": 3
    }
   },
@@ -3746,7 +3799,7 @@
    "kind": "mention",
    "weight": 3,
    "evidence": {
-    "quote": "— Антицензор (Chrome MV3): PAC/DNR/WebRTC-защита, hosts-блокировка, обход блокировок | | [rtynbirf.github.io](rtynbirf.github.io) | АККАУНТ-ОБОЛОЧКА | 648 | 12056 KB | RTYNBIRF LΛBS — 91 Worlds. One",
+    "quote": "— Антицензор (Chrome MV3): PAC/DNR/WebRTC-защита, hosts-блокировка, обход блокировок | | [rtynbirf.github.io](rtynbirf.github.io) | АККАУНТ-ОБОЛОЧКА | 684 | 11893 KB | RTYNBIRF LΛBS — 91 Worlds. One",
     "occurrences": 3
    }
   },
@@ -3756,7 +3809,7 @@
    "kind": "mention",
    "weight": 3,
    "evidence": {
-    "quote": "Я | | [ekspozicii](ekspozicii) | РЕВО·ЭКСПОЗИЦИИ | 583 | 15927 KB | КНИГА ЭКСПОЗИЦИЙ | | [runtime-protocol](runtime-protocol) | ДОКТРИНА·КАНОН | 580 | 6215 KB | Клетка роя cell-swarm: исполнимая м",
+    "quote": "Я | | [ekspozicii](ekspozicii) | РЕВО·ЭКСПОЗИЦИИ | 617 | 16058 KB | КНИГА ЭКСПОЗИЦИЙ | | [runtime-protocol](runtime-protocol) | ДОКТРИНА·КАНОН | 616 | 6407 KB | Клетка роя cell-swarm: исполнимая м",
     "occurrences": 3
    }
   },
@@ -3766,7 +3819,7 @@
    "kind": "mention",
    "weight": 3,
    "evidence": {
-    "quote": "| ЯДРО·ДЕКЛАРАЦИИ | 624 | 4442 KB | agryp — неспящий супервизор агентов уровня PID 1 | | [ruvson-lyrics](ruvson-lyrics) | РЕВО·ЭКСПОЗИЦИИ | 621 | 7278 KB | RUVSON — фонд 71: 68 чистовиков + 3 A",
+    "quote": "ВАН | 657 | 2963 KB | МЕТА-КАРТА вселенной из публичного API. Подделка = красный CI. | | [ruvson-lyrics](ruvson-lyrics) | РЕВО·ЭКСПОЗИЦИИ | 657 | 7090 KB | RUVSON — фонд 71: 68 чистовиков + 3 A",
     "occurrences": 3
    }
   },
@@ -3776,7 +3829,7 @@
    "kind": "mention",
    "weight": 3,
    "evidence": {
-    "quote": "+ инструкционный слой (ОБУЧЕНИЕ). Веса Apache-2.0, генерация — в браузере человека. | | [ruvson-rse2](ruvson-rse2) | РЕВО·ЭКСПОЗИЦИИ | 340 | 6527 KB | RUVSON SINGULARITY ENGINE v2 (RSE-2): с",
+    "quote": "+ инструкционный слой (ОБУЧЕНИЕ). Веса Apache-2.0, генерация — в браузере человека. | | [ruvson-rse2](ruvson-rse2) | РЕВО·ЭКСПОЗИЦИИ | 363 | 6474 KB | RUVSON SINGULARITY ENGINE v2 (RSE-2): с",
     "occurrences": 3
    }
   },
@@ -3786,7 +3839,7 @@
    "kind": "mention",
    "weight": 3,
    "evidence": {
-    "quote": "0). Голова=свёртка SHA-256 журнала. Реестр практик PID0. 67/67 тестов, stdlib-only. | | [singulyar-a0-audit](singulyar-a0-audit) | ДОКТРИНА·КАНОН | 180 | 2523 KB | SINGULYAR × A0 — independent audi",
+    "quote": "aim→evidence такт 04:21 UTC — вердикты append-only хеш-цепью, канон lex-naturae v0.7 | | [singulyar-a0-audit](singulyar-a0-audit) | ДОКТРИНА·КАНОН | 181 | 2534 KB | SINGULYAR × A0 — independent audi",
     "occurrences": 3
    }
   },
@@ -3796,7 +3849,7 @@
    "kind": "mention",
    "weight": 3,
    "evidence": {
-    "quote": "1.2 [В]; «ключ внутри» [О]; «протокол работает» [Н]. Прогон 3 — связка красной нити. | | [singulyar-llm](singulyar-llm) | SINGULYAR | 352 | 5005 KB | Локальная модель СИНГУЛЯРА: Qwen2.5-0.5B-In",
+    "quote": "1.2 [В]; «ключ внутри» [О]; «протокол работает» [Н]. Прогон 3 — связка красной нити. | | [singulyar-llm](singulyar-llm) | SINGULYAR | 375 | 4936 KB | Локальная модель СИНГУЛЯРА: Qwen2.5-0.5B-In",
     "occurrences": 3
    }
   },
@@ -3806,7 +3859,7 @@
    "kind": "mention",
    "weight": 3,
    "evidence": {
-    "quote": "GitHub Pages + Atlas Action (снапшоты с provenance, append-only история). REVE=РЕВО | | [svobodny-dom](svobodny-dom) | НЕРАЗДЕКОДИРОВАН | 122 | 524 KB | СВОБОДНЫЙ ДОМ — Автономия Браузера 1.0",
+    "quote": "GitHub Pages + Atlas Action (снапшоты с provenance, append-only история). REVE=РЕВО | | [svobodny-dom](svobodny-dom) | НЕРАЗДЕКОДИРОВАН | 134 | 540 KB | СВОБОДНЫЙ ДОМ — Автономия Браузера 1.0",
     "occurrences": 3
    }
   },
@@ -3816,7 +3869,7 @@
    "kind": "mention",
    "weight": 3,
    "evidence": {
-    "quote": "веткой rumu в singulyar. (Восстановлен Полиматом из пломбы polimat-vault 2026-11-08) | | [task-graph-propagator](task-graph-propagator) | РОЙ·ЯЧЕЙКИ | 318 | 4790 KB | Task Graph Engine: один пропагатор",
+    "quote": "веткой rumu в singulyar. (Восстановлен Полиматом из пломбы polimat-vault 2026-11-08) | | [task-graph-propagator](task-graph-propagator) | РОЙ·ЯЧЕЙКИ | 341 | 4828 KB | Task Graph Engine: один пропагатор",
     "occurrences": 3
    }
   },
@@ -3826,7 +3879,7 @@
    "kind": "mention",
    "weight": 3,
    "evidence": {
-    "quote": "видео -> самокритика -> доработка. LLM-мозг + open-source руки (ComfyUI/FLUX/Wan2.2) | | [uace-pml](uace-pml) | ПОЛИМАТ-УЛЕЙ | 328 | 8999 KB | UACE x PML — Universal AI Chat Exporter (Evid",
+    "quote": "видео -> самокритика -> доработка. LLM-мозг + open-source руки (ComfyUI/FLUX/Wan2.2) | | [uace-pml](uace-pml) | ПОЛИМАТ-УЛЕЙ | 351 | 9035 KB | UACE x PML — Universal AI Chat Exporter (Evid",
     "occurrences": 3
    }
   },
@@ -3836,7 +3889,7 @@
    "kind": "mention",
    "weight": 3,
    "evidence": {
-    "quote": "ты, расходы и индекс порядка. Next.js 16 · TypeScript · Prisma · Vitest · зелёный CI | | [uace-polymat](uace-polymat) | ПОЛИМАТ-УЛЕЙ | 306 | 2332 KB | UACE x PML — POLYMAT UNIFIED userscripts",
+    "quote": "ты, расходы и индекс порядка. Next.js 16 · TypeScript · Prisma · Vitest · зелёный CI | | [uace-polymat](uace-polymat) | ПОЛИМАТ-УЛЕЙ | 328 | 2366 KB | UACE x PML — POLYMAT UNIFIED userscripts",
     "occurrences": 3
    }
   },
@@ -3846,7 +3899,7 @@
    "kind": "mention",
    "weight": 3,
    "evidence": {
-    "quote": "in-v2](combain-v2) | РОЙ·ЯЧЕЙКИ | 615 | 2876 KB | COMBAIN v2 — self-hosted messenger | | [voice-atlas-llm](voice-atlas-llm) | АТЛАСЫ·ЭПОХИ | 615 | 70814 KB | Атлас-LLM: модель-эксперт по клониров",
+    "quote": "09: 91 публичных, 1 fork) — РАССИНХРОН-2 закрыт журналом lex-domus), стратегия слоёв | | [voice-atlas-llm](voice-atlas-llm) | АТЛАСЫ·ЭПОХИ | 651 | 71024 KB | Атлас-LLM: модель-эксперт по клониров",
     "occurrences": 3
    }
   },
@@ -3856,7 +3909,7 @@
    "kind": "mention",
    "weight": 3,
    "evidence": {
-    "quote": "рал за собой. S0-покой гарантирован. FSM: устав + исполняемый автомат (stdlib-only). | | [web-evolution-1991-2026](web-evolution-1991-2026) | АТЛАСЫ·ЭПОХИ | 308 | 5786 KB | Эволюция Веба 1991→2026 — авто",
+    "quote": "рал за собой. S0-покой гарантирован. FSM: устав + исполняемый автомат (stdlib-only). | | [web-evolution-1991-2026](web-evolution-1991-2026) | АТЛАСЫ·ЭПОХИ | 331 | 5823 KB | Эволюция Веба 1991→2026 — авто",
     "occurrences": 3
    }
   },
@@ -3866,7 +3919,7 @@
    "kind": "mention",
    "weight": 3,
    "evidence": {
-    "quote": "ОЛЬЦО-1 v1–v8. FACT/CALCULATED/MODEL/UNKNOWN разведены. Наблюдательное исследование. | | [windows-chronicle](windows-chronicle) | АТЛАСЫ·ЭПОХИ | 335 | 4389 KB | Полная хроника Microsoft Windows 198",
+    "quote": "ОЛЬЦО-1 v1–v8. FACT/CALCULATED/MODEL/UNKNOWN разведены. Наблюдательное исследование. | | [windows-chronicle](windows-chronicle) | АТЛАСЫ·ЭПОХИ | 358 | 4432 KB | Полная хроника Microsoft Windows 198",
     "occurrences": 3
    }
   },
@@ -3876,7 +3929,7 @@
    "kind": "mention",
    "weight": 3,
    "evidence": {
-    "quote": "нфигурации железа. 12 софт-компонентов. Пломбы SHA256. Проверяй строкой, не смыслом. | | [yazyk-skvoz-epohi](yazyk-skvoz-epohi) | АТЛАСЫ·ЭПОХИ | 336 | 2840 KB | Язык сквозь эпохи · Дом-Автомат v21",
+    "quote": "ов вымеряется, не декларируется. GHOST → WIRE → LIVE → READY · REVE: layout → render | | [yazyk-skvoz-epohi](yazyk-skvoz-epohi) | АТЛАСЫ·ЭПОХИ | 359 | 2876 KB | Язык сквозь эпохи · Дом-Автомат v21",
     "occurrences": 3
    }
   },
@@ -6881,6 +6934,26 @@
    }
   },
   {
+   "a": "witness-protocol",
+   "b": "hologram",
+   "kind": "mention",
+   "weight": 1,
+   "evidence": {
+    "quote": "ки. - MCP-обёртка и Agent Card — §5 спеки, реализуются приёмкой. - Мембранная автоматика (hologram, ноосетка, баннеры) подключается автоматом дома при приёмке. ## Связанные тела `rtynbir",
+    "occurrences": 1
+   }
+  },
+  {
+   "a": "witness-protocol",
+   "b": "lex-domus",
+   "kind": "mention",
+   "weight": 1,
+   "evidence": {
+    "quote": "ме rtynbirf: автомат `invariant-witness` (87 тел флота), такты pentad, `claim→evidence` в lex-domus, вещество-корпус `cycle-212` в genesis. Издание — 2026-12-28, агентная сессия по прямому",
+    "occurrences": 1
+   }
+  },
+  {
    "a": "yazyk-skvoz-epohi",
    "b": "revo",
    "kind": "mention",
@@ -6902,8 +6975,8 @@
   }
  ],
  "gaps": [
-  "karta: нет таблицы паспорта (самоотчёт недоступен)",
   "pid-integrity: нет таблицы паспорта (самоотчёт недоступен)",
-  "protochelovek: нет таблицы паспорта (самоотчёт недоступен)"
+  "protochelovek: нет таблицы паспорта (самоотчёт недоступен)",
+  "witness-protocol: нет таблицы паспорта (самоотчёт недоступен)"
  ]
 }
